@@ -1,0 +1,65 @@
+# Looks like a repeat, but adds a detail, so everything stays. [[ ]] marks a part that may be deleted.
+I want to buy a jacket, like a black leather jacket with a hood. Suggest three good brands for winter.
+I need a logo for my shop, a round logo with a cow in the middle. Use green and white colours.
+Make a table of the planets, a table that also shows the distance from the Sun and the number of moons.
+Write a message to my friend, I mean my school friend who lives in Canada. Ask when they are coming home.
+I want a page with a form, like a contact form with name, email and message. Send the data to my inbox.
+Give me a diet plan, a plan for a diabetic person who works at night. Keep the food Indian and cheap.
+I need a photo app, basically an app that can blur the background and add a frame. It should work offline.
+Build a calculator, a scientific calculator with sin, cos and tan. Show the history on the right side.
+Suggest a phone, like a small phone that fits in one hand and has a good camera for night photos.
+Write a story about a dog, a lost dog who finds a new family in a snowy town. Make the ending sad.
+I need a list of books, short books that a ten year old can finish in a week. Prefer funny stories.
+Explain how to cook rice, brown rice in a pressure cooker, and tell me the right amount of water.
+I want to learn guitar, I mean only the chords for simple campfire songs. Plan twenty minutes a day.
+Make a website for my gym, a dark website with a booking calendar and trainer photos on the first page.
+Create a poster, a big A2 poster for the school play about space. Put the date at the bottom.
+Help me write a complaint, a formal complaint to the bank about a wrong charge on my card.
+I want a workout, like a quiet workout I can do without jumping because people live below me.
+Sort these files, sort them by date and then by size, and put the largest file at the top.
+Give me a password rule, a rule that asks for one symbol and one capital letter. Show a regex too.
+Translate my menu names into French, simple French that tourists can say, and keep the prices beside them.
+Write code to read a file, a large CSV file that does not fit in memory. Print the total of each column.
+I need a birthday cake idea, an eggless cake idea for a child who loves trains and the colour blue.
+Plan a trip to the hills, a slow trip with my grandparents who can walk only a little each day.
+Write an answer for biology, a five mark answer with a labelled diagram about the human heart.
+Mujhe ek button chahiye matlab ek lal gol button jo page ke neeche ho. Click karne par form khulna chahiye.
+Mujhe website banani hai matlab ek photo gallery wali website jisme log comment bhi kar sake. Mobile pe bhi chale.
+Dost ke liye gift batao matlab aisa gift jo haath se bana sakte hai. Uska birthday agle hafte hai.
+Ek kahani likho matlab darawni kahani jo ek purane haveli me hoti hai. Ant me sab theek ho jaye.
+Mujhe phone lena hai matlab achhe camera wala phone jisme battery do din chale. Teen naam batao.
+Ghar ke liye budget banao matlab chaar logon ka budget jisme school fees aur dawai bhi ho.
+Mujhe python seekhni hai matlab data ka kaam karne layak python. Roz ek ghanta de sakta hu.
+Ek app ka idea do matlab kisano ke liye app jo mausam aur mandi ka bhaav bataye. Hindi me ho.
+Recipe chahiye matlab bina oven wali cake recipe jo bachche bhi bana sake. Samaan ghar ka ho.
+Email likho matlab principal ko email ki beti ko do din ki chhutti chahiye. Wajah shaadi hai.
+Mera laptop slow hai matlab game kholte hi garam hoke band ho jata hai. Kya karu step me batao.
+Ek poster banana hai matlab blood donation ka poster jisme samay aur jagah badi dikhe.
+Table banao matlab jisme naam umar aur shehar ho aur umar ke hisaab se sort ho.
+Gaana likho matlab bachcho ke liye chhota gaana jisme ginti sikhaye. Tune aasan rakhna.
+મારે એક બટન જોઈએ છે એટલે કે લાલ ગોળ બટન જે પાનાની નીચે હોય. દબાવું ત્યારે ફોર્મ ખુલવું જોઈએ.
+મારે વેબસાઇટ બનાવવી છે એટલે કે ફોટાની ગેલેરીવાળી વેબસાઇટ જેમાં લોકો અભિપ્રાય લખી શકે.
+મિત્ર માટે ભેટ કહો એટલે હાથે બનાવી શકાય એવી ભેટ. એનો જન્મદિવસ આવતા અઠવાડિયે છે.
+એક વાર્તા લખો એટલે જૂની હવેલીની ડરામણી વાર્તા. અંતે બધું સારું થઈ જાય.
+મારે ફોન લેવો છે એટલે સારા કેમેરાવાળો ફોન જેની બેટરી બે દિવસ ચાલે. ત્રણ નામ આપો.
+ઘરનું બજેટ બનાવો એટલે ચાર જણનું બજેટ જેમાં શાળાની ફી અને દવા પણ આવે.
+રેસીપી જોઈએ એટલે ઓવન વગરની કેક જે બાળકો પણ બનાવી શકે. સામાન ઘરનો હોય.
+ઈમેલ લખો એટલે આચાર્યને ઈમેલ કે દીકરીને બે દિવસની રજા જોઈએ છે. કારણ લગ્ન છે.
+એપનો વિચાર આપો એટલે ખેડૂતો માટેની એપ જે હવામાન અને બજારભાવ બતાવે.
+પોસ્ટર બનાવવું છે એટલે રક્તદાનનું પોસ્ટર જેમાં સમય અને જગ્યા મોટાં દેખાય.
+ટેબલ બનાવો એટલે જેમાં નામ ઉંમર અને શહેર હોય અને ઉંમર પ્રમાણે ગોઠવાય.
+ગીત લખો એટલે બાળકો માટે નાનું ગીત જે ગણતરી શીખવે. ધૂન સહેલી રાખજો.
+I want to buy a jacket, [[a coat or jacket or whatever you call it]]. It must be black with a hood.
+I need a round logo for my shop, [[like a logo I can use for the shop]]. Put a cow in the middle.
+Explain how rain forms, [[I mean how rain actually gets made]]. Use one drawing made of text.
+Give me a dinner recipe, [[something to cook for dinner]]. I have potatoes, eggs and cheese.
+Fix the typo on my home page, [[the spelling mistake that is on the home page]]. It is in the title.
+I want a quiet workout, [[like a workout that is quiet]]. People live below me, so no jumping.
+Make a packing list for a beach trip, [[a list of what to pack for the beach]]. We leave on Sunday.
+Mujhe ek lal button chahiye [[matlab laal rang ka button]]. Click karne par form khulna chahiye.
+Dost ke liye gift batao [[matlab dost ko kya gift du]]. Wo khud kuch banane ka shauk rakhta hai.
+Baarish kaise hoti hai batao [[matlab paani kaise barasta hai]]. Ek chota sa diagram bhi do.
+Mera phone garam hota hai [[matlab phone bahut garam ho jata hai]]. Game khelte waqt hota hai kya karu.
+મારે લાલ બટન જોઈએ છે [[એટલે કે લાલ રંગનું બટન]]. દબાવું ત્યારે ફોર્મ ખુલવું જોઈએ.
+વરસાદ કેવી રીતે પડે એ કહો [[એટલે પાણી કેમ વરસે છે]]. એક નાનું ચિત્ર પણ આપો.
+મિત્ર માટે ભેટ કહો [[એટલે મિત્રને શું ભેટ આપું]]. એને ચિત્રો દોરવા ગમે છે.

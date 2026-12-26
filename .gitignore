@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+*.db
+*.sqlite*
+
+# Private ChatGPT history: never publish
+english_prompts.txt

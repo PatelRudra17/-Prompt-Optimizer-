@@ -1,0 +1,937 @@
+English Prompts:-
+1. I want to create a button, like a normal button, a clickable button that users can click.
+When someone clicks that button, the button should show a message saying hello, just a simple hello message.
+
+2. Make me a login page, sign-in page or user authentication page, whatever you call it.
+I just want users to enter their email and password and log in, nothing more, just simple login functionality.
+
+3. I want Python code for adding two numbers together, like if I give two numbers then it should add both numbers.
+After adding those two numbers, it should show me the total, sum or addition result of those numbers.
+
+4. Can you make a website for me, a webpage or a simple web page where my name is displayed?
+I want my name to appear in the center, exactly in the middle of the page, like horizontally and vertically centered.
+
+5. I need a search bar, search box, search field or whatever it is called where I can search something.
+When I type something in that search box it should search for that particular thing and show matching results.
+
+6. Write a code to remove duplicate values, repeated values or same values from my Python list.
+Like if one number is coming again and again multiple times then keep it only one time and remove all other copies.
+
+7. I want to change the background color of my website, the background colour of my webpage actually.
+Make it black, completely black, like a dark black background with white text in white colour.
+
+8. Give me a program that checks whether a number is even or odd, like which type of number it is.
+If the number is even then print even and if the number is odd then print odd, just tell me even or odd.
+
+9. I want to save my data, store my information and keep my records permanently somewhere in a database.
+Basically when I close my application and open it again my previously saved data should still be saved there.
+
+10. Please check my code, review my code, analyze my code and find errors, mistakes and bugs in my code.
+After finding all those errors fix them and give me the corrected, updated and properly working version of my code.
+
+Hinglish Prompts:- 
+11. Mujhe ek simple sa button banana hai matlab ek normal button jo click karne wala button hota hai.
+Us button ko jab me click karu tab ek message aana chahiye matlab hello ka message show hona chahiye.
+
+12. Bhai mujhe ek login page banana hai sign in page ya fir authentication wala page jo bhi bolte hai usko.
+Bas user apna email dale password dale aur login ho jaye matlab simple sa login karna hai aur kuch nahi.
+
+13. Mujhe Python me ek code chahiye jo do number ko plus kare matlab addition kare dono number ka sum nikale.
+Jaise me 5 aur 10 du to dono ko add karke mujhe 15 answer me output me result me dikhaye.
+
+14. Mere paas ek list hai us list me bahut sare same same number hai jo baar baar repeat ho rahe hai.
+To mujhe wo repeated duplicate same numbers ko remove karna hai matlab ek number sirf ek hi baar rehna chahiye.
+
+15. Mujhe meri website ka colour change karna hai matlab website ke piche ka jo background hai uska colour.
+Usko black karna hai dark black matlab pura black colour hona chahiye background me aur text white hona chahiye.
+
+16. Ek aisa code bana ke do jisme me apna naam likhu aur wo mera naam mujhe wapas dikhaye.
+Matlab me jo bhi name input me du wahi same name output me print hona chahiye jo mene input me diya tha.
+
+17. Mujhe ek photo upload karne ka option chahiye matlab image upload ya picture upload karne ka feature.
+User apne computer se photo select kare aur wo selected image website par upload hoke wahi par dikhni chahiye.
+
+18. Mera code work nahi kar raha hai matlab run to ho raha hai lekin jo output aana chahiye wo output nahi aa raha hai.
+To tum code ko check karo dekho samjho kaha problem hai kya error hai aur usko solve karke fix karke do.
+
+19. Mujhe ek delete ka option banana hai matlab remove karne ka option jisse me koi bhi record hata saku.
+Jab me delete button par click karu to wo particular data delete ho jana chahiye matlab permanently remove ho jana chahiye.
+
+20. Mujhe ek chota sa simple basic calculator banana hai jyada advanced nahi chahiye ekdam simple wala calculator.
+Jisme plus addition minus subtraction multiply multiplication aur divide division kar sake bas itna hi karna hai.
+
+Gujarati Prompts:- 
+21. મારે એક બટન બનાવવું છે એટલે કે એક સામાન્ય સાદું બટન જેની ઉપર ક્લિક કરી શકાય એવું બટન.
+હવે જ્યારે હું એ બટન ઉપર ક્લિક કરું ત્યારે મને હેલો એવો મેસેજ દેખાવો જોઈએ બસ હેલો જ દેખાવું જોઈએ.
+
+22. મારે એક લોગિન પેજ બનાવવું છે એટલે કે સાઇન ઇન પેજ અથવા તો યુઝર લોગિન કરવાનું પેજ જેને પણ કહેવાય એ.
+એમાં યુઝર પોતાનું ઈમેલ નાખે અને પાસવર્ડ નાખે એટલે એ લોગિન થઈ જાય બસ આટલું જ કરવાનું છે.
+
+23. મને Python માં એવો કોડ આપો જેમાં બે નંબરનો સરવાળો થાય એટલે કે બન્ને નંબર પ્લસ થાય અને એનો સરવાળો મળે.
+જેમ કે હું પાંચ અને દસ આપું તો એ બન્નેનો સરવાળો કરીને મને પંદર જવાબમાં રિઝલ્ટમાં બતાવે.
+
+24. મારી પાસે એક લિસ્ટ છે અને એ લિસ્ટમાં એકના એક નંબર વારંવાર ઘણી બધી વાર આવે છે એટલે કે ડુપ્લિકેટ નંબર આવે છે.
+તો મારે એ વારંવાર આવતા સરખા નંબર કાઢી નાખવા છે અને દરેક નંબર ખાલી એક જ વખત રાખવો છે.
+
+25. મારે મારી વેબસાઇટનો કલર બદલવો છે એટલે કે વેબસાઇટની પાછળ જે રંગ દેખાય છે એ બેકગ્રાઉન્ડનો કલર બદલવો છે.
+એનો કલર કાળો કરવો છે એટલે કે આખું બેકગ્રાઉન્ડ બ્લેક કાળા રંગનું દેખાવું જોઈએ.
+
+26. મારે એક એવો પ્રોગ્રામ બનાવવો છે જેમાં હું મારું નામ લખું અને પછી એ પ્રોગ્રામ મને મારું નામ બતાવે.
+એટલે કે હું જે નામ ઇનપુટમાં આપું એ જ નામ મને આઉટપુટમાં પાછું પ્રિન્ટ કરીને બતાવવું જોઈએ.
+
+27. મારે વેબસાઇટમાં એક ફોટો અપલોડ કરવાનો ઓપ્શન જોઈએ છે એટલે કે ઇમેજ અથવા પિક્ચર અપલોડ કરવાની સુવિધા જોઈએ છે.
+જ્યારે હું કમ્પ્યુટરમાંથી ફોટો પસંદ કરું ત્યારે એ પસંદ કરેલો ફોટો વેબસાઇટ ઉપર અપલોડ થઈને દેખાવો જોઈએ.
+
+28. મારો કોડ બરાબર કામ નથી કરતો એટલે કે કોડ રન તો થાય છે પણ જે જવાબ આવવો જોઈએ એ જવાબ આવતો નથી.
+તો તમે મારો કોડ જુઓ ચેક કરો અને એમાં શું ભૂલ છે શું એરર છે એ શોધીને સુધારીને મને સાચો કોડ આપો.
+
+29. મારે એક એવો ઓપ્શન જોઈએ છે જેનાથી હું ડેટા ડિલીટ કરી શકું એટલે કે ડેટા કાઢી શકું અથવા રિમૂવ કરી શકું.
+જ્યારે હું ડિલીટ બટન ઉપર ક્લિક કરું ત્યારે એ ડેટા હંમેશા માટે ડિલીટ થઈ જવો જોઈએ એટલે કે પાછો ના દેખાવો જોઈએ.
+
+30. મારે એક નાનું સાદું સિમ્પલ કેલ્ક્યુલેટર બનાવવું છે બહુ મોટું કે એડવાન્સ બનાવવું નથી સામાન્ય કેલ્ક્યુલેટર જ જોઈએ છે.
+જેમાં સરવાળો એટલે પ્લસ બાદબાકી એટલે માઇનસ ગુણાકાર એટલે મલ્ટિપ્લાય અને ભાગાકાર એટલે ડિવિઝન કરી શકાય.
+
+
+for English :- 
+Education & exams
+
+1. I keep reading the definition of gravity and then reading it again and still I don’t get what gravity actually is.
+Can you explain it with just one thing, like why a mango falls down when it falls off a tree?
+
+2. I need a timetable, a study plan, basically a little schedule for the time I have to study tonight.
+I’ve got 7 to 9, only those two hours, so fit maths and English in there with one 10 minute break.
+
+3. What’s 15 percent of 800, I mean out of the full 800 how much would just the 15 percent part be?
+Show me how you got it on paper, like how I’d work it out myself without using a calculator.
+
+4. I always mix up weather and climate, like I know they’re different but I keep saying one when I mean the other.
+Give me a tiny table with three differences, just three rows so I can learn those three.
+
+5. Give me a little quiz on fractions, just a few questions to test myself on fractions before my test.
+Ask five questions one by one and wait for me to answer each one before you tell me if I got it right.
+
+6. For my exam I need that water cycle answer, you know how water goes up and comes back down again.
+Write it like a 4 mark answer in four short points, something I can actually write for four marks.
+
+7. I need to remember the planets in order and I keep forgetting which planet comes after which planet.
+Can you make one funny English sentence where the first letters give all eight in order from the Sun?
+
+8. Is it “she go to college” or “she goes to college”? I keep writing go and then changing go to goes.
+Tell me which sentence to write and give me the rule in just one line, one simple line.
+
+9. I need some cards for revision, those question and answer cards, I think they’re called flashcards.
+Make six on parts of a plant with a question on the front and a really short answer on the back.
+
+10. I’m doing a talk about saving water and I only need the start of the talk, the opening bit before the actual talk.
+Give me two opening lines for a school assembly and start the first one with a question.
+
+11. I wrote “Plants use sunlight to make food. They take in carbon dioxide and release oxygen.” Can you shorten that, like make it shorter?
+I want the same thing in one sentence, one sentence that still mentions both gases.
+
+12. I have to draw a food chain, that little diagram with arrows showing what eats what.
+Just use grass, a snake and a mouse and show which way those arrows should actually point.
+
+13. Can you check my average, I mean the average marks I got from these marks, 60, 75 and 90?
+I got 70 as my answer so if 70 is wrong show me exactly where my answer differs from yours.
+
+14. I’m stuck on x again, that find x question where you have to find what number x is.
+It’s 2x + 6 = 14. Give me just the first hint and stop there, I want to find x myself.
+
+15. What does scarce mean, I mean what does that word actually mean in normal everyday English?
+Give me two sentences using scarce, one about water and one about time, so I see it used both ways.
+
+16. We need a name for our science project, a title really, just the title that goes on top of the project.
+We’re making a rainwater collector from bottles. Give me five titles under six words each.
+
+17. I have to speak against homework, like I’m on the side that says we shouldn’t get homework on weekends.
+Give me three reasons against weekend homework and one reply if someone says practice is important.
+
+18. Can you put these things in order, like a timeline, what happened first and then what happened next?
+I’ve got 1947 independence, 1930 Dandi March and 1942 Quit India. Put the year beside each one.
+
+19. I need the opposite of some words, like the reverse meaning words, antonyms I think they’re called.
+For ancient, narrow, noisy and empty give one opposite each and put it right next to the original word.
+
+20. For my lab book I need the aim, only that aim or objective part at the top of the experiment.
+We’re checking if sugar dissolves faster in warm water than cold water. Write just the aim in one line.
+
+21. I have 12 chapters left, twelve whole chapters, and only three days before my exam.
+Split them up equally day by day and keep the last hour of day three free for going over it all again.
+
+22. My younger brother asked me why we get shadows, like why a shadow comes along when we walk in the sun.
+How do I explain that to a six year old using a torch and a toy, just those two things?
+
+23. I need MCQs, those multiple choice questions where you pick the right answer from the options.
+Make four about the solar system with four options each and put all the answers together at the very end.
+
+24. What comes next in 3, 6, 12, 24? I mean the next number after 24 in this number pattern.
+Give me the next two numbers actually, two of them, and tell me the rule you used.
+
+25. I keep getting confused about there, their and they’re because all three sound the same to me, exactly the same.
+Can you use all three in one English sentence and bold each of those three words?
+
+26. I need to change metres to centimetres, like convert the length I have in metres into cm.
+Do 2.5 m and 0.75 m and show the multiplication for both, not just the two answers.
+
+27. For the last slide I need a conclusion, the ending part where we finish our presentation and wrap it up.
+Our topic is reducing plastic at school. End with one thing students can start doing tomorrow.
+
+28. I’m making notes on nouns and I need examples, actual examples of naming words that I can underline.
+Write three short English sentences and underline only the nouns in each sentence.
+
+29. How do I ask my teacher for one more day, just one extra day to submit my assignment?
+Write a polite two line message saying my file got damaged and I’ll submit it tomorrow.
+
+30. I want to practise a viva, like a little oral exam where you’re the teacher and I’m answering you.
+Start with one easy question on evaporation and ask the next one based on what I actually say.
+
+
+Business & marketing
+
+1. I need a name for my little tea stall, a shop name or brand name, basically what I should call it.
+Give me ten names using the word Chai and keep each name to two words.
+
+2. I’m putting up a sale post, like a discount post about the discount we’re giving this Sunday.
+Write one Instagram caption for 20% off all shoes and make it clear it’s Sunday only.
+
+3. Can you work out my profit, like how much I actually made after paying what I paid for the bag?
+I bought it for ₹450, sold it for ₹620 and paid ₹30 for packing. Count that packing too.
+
+4. A customer keeps asking where the parcel is and honestly the parcel is still here, it hasn’t even gone out yet.
+Write a short sorry message saying we’ll dispatch tomorrow. Tomorrow is dispatch, not delivery.
+
+5. I want that short line under a logo, a slogan or tagline or whatever that little line is called.
+It’s for a bakery that bakes fresh every morning. Give me four options of five words or less.
+
+6. Help me write the details for this bottle, I mean the product description on the page where we sell the bottle.
+It’s a blue 750 ml steel bottle with a screw cap. Make it two lines and don’t add any other features.
+
+7. I’m confused about stock, like what’s left in stock after all the things that went out and came back.
+We had 50 shirts, sold 18 and got 3 back in sellable condition. How many can I sell now?
+
+8. I want to ask people what they thought of our food, like feedback or a little review of the food.
+Give me three WhatsApp questions about taste, quantity and packing, one question for each.
+
+9. I have to remind a customer about payment, the pending payment that’s still pending from last week.
+Ask for ₹1,250 by Friday in a friendly way. Please don’t make it sound like I’m angry.
+
+10. I need a price list, like a menu card with prices next to the items, just names and prices really.
+Tea is ₹15, coffee ₹30 and toast ₹25. Put the cheapest one first and the costliest one last.
+
+11. Could you make a plan for what to post, like a content calendar so I don’t have to think of what to post every day?
+Plan Monday to Friday for my flower shop with one photo idea and one caption per day.
+
+12. I want to announce we’re open again, like reopened, back open after the work we did inside the shop.
+Make a two line sign for the door saying we’re back from Monday, 10 am to 8 pm.
+
+13. I need a reply to a review, a customer review where they said “Lovely cake but the writing was wrong.”
+Thank them for liking the cake and apologise for the writing. Don’t offer a refund in the reply.
+
+14. I’m trying to figure out which offer is better, which deal actually costs me less for the same 12 cups.
+One seller wants ₹360 for 12 and another wants ₹165 for 6. Compare the cost for 12 both ways.
+
+15. I need words for a poster, just the text I should put on a poster, I’ll design the actual poster myself.
+It’s a free pottery demo at 4 pm on Saturday at our studio. Add one line asking people to bring a friend.
+
+16. What should I put in my bio, my Insta bio, that tiny bit under my name on Instagram?
+I sell handmade candles in Surat and take orders by DM. Keep the whole bio under 100 characters.
+
+17. We’ve run out of the red one, the red kurta is sold out, there’s literally no red left.
+Tell the customer in one message that the same size is available in green and ask if green works.
+
+18. I’m making a bill and I want to know the total, the final total after that little discount I promised.
+It’s 3 notebooks at ₹40 each and 2 pens at ₹10 each. Take ₹15 off the whole bill just once.
+
+19. How do I tell people we’ve shifted, like we moved the shop but it’s still the same shop with the same name?
+Write an SMS saying we’re now opposite City Library and our phone number hasn’t changed.
+
+20. I want to ask the supplier for a price, a quote or quotation, basically how much he’ll charge me for boxes.
+Ask for rates for 100 and 500 boxes separately and ask if shipping is included in those rates.
+
+21. I need a quick thank you note, a little thank you card to put inside every order we pack.
+Thank the buyer for supporting a small shop and leave a blank where I can write their name by hand.
+
+22. How many orders did I get per day on average, I mean if I spread the orders across all the days equally?
+Monday 8, Tuesday zero, Wednesday 10. Tuesday was zero but please count Tuesday as a day.
+
+23. Help me name the sizes on my juice menu, small medium large sounds so boring, just small medium large.
+Give me three fun size names in order and put 200, 350 and 500 ml beside the right names.
+
+24. I’m trying to say the shop is closed for lunch, like it’s closed now but it’s only a lunch break.
+Make a sign saying closed from 1 to 2 pm and open again at 2, in English and Gujarati.
+
+25. I need a few questions people normally ask, FAQs, like the common questions customers ask again and again.
+We deliver in Surat only, delivery is ₹40 and it takes two days. Turn that into three Q&As.
+
+26. I made a reel of a plain mug turning into a printed mug and I need the very first line, the hook people hear first.
+Give me three different opening lines under eight words each. Don’t spoil what the final print is.
+
+27. Can you group these things by type, like put similar items together so similar stuff is together on the shelf?
+Pens, soap, pencils, shampoo, rice and flour. Give each of the three groups a shelf label.
+
+28. I need to say our prices are going up, like a small increase in the price of our monthly tiffin.
+It’s ₹2,200 now and ₹2,400 from 1 July. Write a polite notice showing both prices clearly.
+
+29. I want a poll, one of those vote things on Instagram where people tap which flavour they want us to make next.
+The choices are mango and chocolate. Give me a fun question and just those two choices.
+
+30. Can you tidy up my ad, like make it sound less shouty because right now it’s just shouting the same thing?
+It says “BUY NOW BUY NOW LAST 5 BAGS LEFT!!!” Keep the five bags detail and use no exclamation marks.
+
+
+Careers & office work
+
+1. Can you give me a short intro for an interview, that tell me about yourself answer where I introduce myself?
+I’m a final year IT student and I built a library app with two friends. Make it about 30 seconds.
+
+2. I want to put this on my resume, my CV, under that section where I write what I did at work.
+I checked 40 invoices a day in Excel. Make it one bullet and keep that number 40 in there.
+
+3. I’ve written the whole email already and I only need the subject, the subject line at the top of that email.
+I’m applying for a data analyst internship. Give me three subject lines and leave the email itself alone.
+
+4. I need a day off, just a single day of leave on Friday for a family function at home.
+Write a short request to my manager and mention I’ll finish the report on Thursday before I go.
+
+5. The interview is at 11 but my exam is at 11 too so I can’t be at the interview at 11.
+Can you ask HR if I can come at 3 pm the same day instead? Ask first, it isn’t confirmed.
+
+6. I’m sending a follow up, like a reminder email because I applied last week and haven’t heard anything back yet.
+Ask about the status of my design internship application in under 60 words without sounding impatient.
+
+7. I need to tell the team what I did today, a daily update or status update, just today’s work update.
+Finished the slides, waiting for sales figures, tomorrow I’ll add the charts. Put it in three bullets.
+
+8. My message sounds rude, like really rude when I read it back. It says “Send the file now.”
+Make it polite but still ask for the file by 4 pm today, I do need it by four.
+
+9. I’ve got a meeting to run and I need an agenda, like what to talk about and how long to talk about each thing.
+It’s 20 minutes total. Cover progress, problems and next steps and make the times add up to 20.
+
+10. Can you make a to do list from my notes, like pull out who has to do what from what I wrote down?
+“Neha calls vendor Monday. Raj sends budget Tuesday. Venue undecided.” Keep that last item unassigned.
+
+11. I need a little headline for LinkedIn, the one line people see under my name before they open my profile.
+I’m a fresher learning SQL and Excel. Give me three versions that sound honest about being a beginner.
+
+12. Can we practise an interview, I mean you interview me like a real person taking my interview?
+For a receptionist job ask one question at a time and give feedback after I answer each one.
+
+13. I have to decline an offer, say no to the job offer but say no nicely because they’ve been really nice.
+Thank them for their time and say I’ve accepted another role. Keep it to four lines.
+
+14. I’m new here, it’s my first day and I have to put something in the group to say hi to everyone.
+Write a casual two line intro for the team chat. I’m Mira and I’m joining the design team.
+
+15. I sent the wrong attachment, the email is right but the file I attached to the email is the wrong file.
+Write a correction asking them to ignore the earlier file and use Budget_v2.xlsx attached this time.
+
+16. Can you tell me how long I actually worked, like actual work hours if I take the break out of my office hours?
+I came at 9:20 am and left at 6:05 pm with a 45 minute lunch. Give me hours and minutes.
+
+17. I’m taking Monday off and need that automatic reply email, the out of office reply that goes out on its own.
+Say I’ll be back Tuesday and for urgent things they should contact Asha. No phone number please.
+
+18. Please turn this into something I can put on a certificate, like the actual sentence printed on the certificate.
+Dev Shah completed a six week marketing internship in May 2026. Keep it one formal sentence.
+
+19. What questions can I ask at the end when they ask me if I have any questions for them?
+Give me two questions for the interviewer, one about training and one about the first month of work.
+
+20. I need to tell my boss I’ll be late, running late, basically I won’t reach at my normal time today.
+My bus broke down and I expect to reach by 10:30 am. Make it a one sentence text.
+
+21. I want to ask my old teacher for a reference, like can I give their name as my reference on a job form?
+Draft a WhatsApp message asking permission first and mention it’s for a trainee role.
+
+22. I’ve got two tasks due, well three actually, and I need to know what to do first and what can wait.
+It’s 9 am. Call at 10, send report by noon, file receipts by Friday. Today is Tuesday. Put them in order.
+
+23. How do I thank my teammate, like give her credit for helping me when I really needed help?
+Riya fixed my slides ten minutes before the demo. Make it a warm one line shout out for our group.
+
+24. I’m making a handover note, that note you leave for the next person so they know what’s done and what’s left.
+Orders are packed, labels still need printing and the key is with Ravi. Split it into done, pending and contact.
+
+25. I need a meeting invite, an invitation for a quick call about the launch, just a short launch call.
+It’s Wednesday 2 to 2:15 pm IST. Give me a title and one line for the calendar invite.
+
+26. Can you help me explain the gap, the six month gap between graduating and starting my first job?
+I spent it caring for family. Give me a two sentence answer without getting into private details.
+
+27. I need one of those checklists, a tick list of things I should take with me so I don’t forget anything on joining day.
+HR asked for ID, two photos and a bank form. Make just those items into boxes I can tick.
+
+28. I want a better word for helped, I’ve used helped and helped and helped in every line of my resume.
+Give me five alternatives to “helped” that show I supported the team without saying I led it.
+
+29. I need to ask for more time on the report, an extension, basically move my deadline a little further.
+It’s due Thursday and I need until Friday noon because the figures arrived late. Ask politely in two lines.
+
+30. Please sort my skills into groups, like put the skills that go together under the same heading on my CV.
+Excel, teamwork, listening, SQL, PowerPoint and time management. Use only two headings, technical and soft skills.
+
+
+
+for Hinglish:-
+Education & exams
+
+1. Gravity ki definition padh raha hu baar baar padh raha hu fir bhi gravity hoti kya hai samajh nahi aa raha.
+Bas aam ped se neeche hi kyu girta hai usi ek example se samjha do na.
+
+2. Aaj raat padhne ka timetable bana do ya study plan bolo ya schedule bolo bas kab kya padhu wo likh do.
+7 se 9 hi time hai usi do ghante me maths aur English dono aur beech me 10 minute ka ek break rakhna.
+
+3. 800 ka 15 percent kitna hota hai matlab pure 800 me se jo 15 taka wala hissa hai wo kitna aayega?
+Calculator ke bina kaise nikala wo bhi likh do jaise copy me likhte hai waise.
+
+4. Weather aur climate dono ko mix kar deta hu ek ki jagah dusra bol deta hu har baar.
+Dono ka farak table me likh do sirf teen difference bas teen hi yaad karne hai.
+
+5. Fractions ka chota sa test lo na mera matlab exam se pehle thodi fraction ki practice karni hai.
+Paanch sawal ek ek karke puchna pehle mujhe jawab dene dena fir batana sahi tha ya galat.
+
+6. Exam ke liye water cycle ka answer chahiye wo paani upar jaata hai fir neeche aata hai wala cycle.
+4 marks ke hisaab se chaar chote points me do jo me exam me 4 marks ke liye likh saku.
+
+7. Planets ka order yaad karna hai par har baar bhul jaata hu konse planet ke baad konsa aata hai.
+Ek funny English line bana do jiske first letters se Sun se shuru karke aatho ka order yaad rahe.
+
+8. “She go to college” likhu ya “she goes to college” likhu? Pehle go likhta hu fir go ko goes kar deta hu.
+Bas sahi wala sentence batao aur ek line me rule bata do kyu wahi sahi hai.
+
+9. Revision ke liye wo cards chahiye question answer wale cards flashcards bolte hai shayad.
+Plant ke parts pe 6 bana do aage sawal aur piche usi sawal ka ekdum chota answer.
+
+10. Paani bachane pe speech hai bas speech ki starting chahiye matlab shuru me jo bolte hai wahi.
+School assembly ke liye do line likh do aur pehli line me ek sawal se start karna.
+
+11. Maine likha “Plants use sunlight to make food. They take in carbon dioxide and release oxygen.” Isko short karke chota kar do.
+Ek hi English sentence me wahi baat chahiye bas dono gases ke naam rehne chahiye.
+
+12. Food chain banani hai wo arrow wala diagram jisme dikhate hai kaun kisko khaata hai.
+Bas grass snake aur mouse lo aur arrow kidhar se kidhar jaayega wo dikhao.
+
+13. Mera average check kar do matlab 60 75 aur 90 in marks ka jo average niklega wo.
+Mera answer 70 aaya hai agar 70 galat hai to sahi hisaab dikha ke kitna farak hai batao.
+
+14. Fir se x pe atak gaya hu wo x ki value nikalo wala sawal hai na wahi.
+2x + 6 = 14 hai bas pehli hint deke ruk jaana x mujhe khud nikalna hai.
+
+15. Scarce ka matlab kya hai matlab simple everyday English me iska meaning kya hoga?
+Scarce use karke do English sentence do ek paani pe aur ek time pe dono me wo word daalna.
+
+16. Science project ka naam chahiye matlab title jo project ke upar bade me likhte hai wo naam.
+Bottle se baarish ka paani jama kar rahe hai 5 title do har ek 6 words se chota ho.
+
+17. Homework ke against bolna hai matlab weekend pe homework nahi milna chahiye us side se bolna hai.
+Teen reason do aur koi bole practice zaroori hai to usko kya jawab du wo ek jawab bhi do.
+
+18. Ye sab order me laga do timeline jaisa pehle kya hua uske baad kya hua waise.
+1947 azadi, 1930 Dandi March aur 1942 Bharat Chhodo hai har event ke saath year bhi rakhna.
+
+19. Kuch words ke ulte meaning chahiye opposite words ya antonyms jo bhi bolte hai.
+Ancient, narrow, noisy aur empty ke saamne ek ek opposite English me likh do usi word ke bagal me.
+
+20. Practical book me aim likhna hai khali aim ya objective jo experiment ke upar aata hai wahi.
+Garam paani me chini thande paani se jaldi ghulti hai kya ye check karna hai bas ek line ka aim do.
+
+21. 12 chapters baaki hai pure baarah aur exam me bas teen din bache hai.
+Roz barabar chapters baant do aur teesre din ka aakhri ek ghanta sab wapas padhne ke liye khaali rakhna.
+
+22. Chote bhai ne pucha shadow kyu banti hai matlab dhoop me chalte hai to parchai saath kyu chalti hai.
+6 saal ka hai torch aur ek khilone se kaise samjhau bas ye do cheez se?
+
+23. MCQ chahiye wo options wale sawal jisme sahi option choose karte hai.
+Solar system pe 4 sawal har ek ke 4 option aur saare answer ek saath bilkul last me dena.
+
+24. 3, 6, 12, 24 ke baad kya aayega matlab is pattern me 24 ke aage kya number hoga?
+Actually agle do number batao dono aur kaunsa rule lagaya wo bhi bolna.
+
+25. There their aur they’re me confusion hai kyuki teeno sunne me same lagte hai ekdum same.
+Ek hi English sentence me teeno use karo aur un teeno words ko bold karna.
+
+26. Metre ko centimetre me badalna hai matlab mere paas metre me hai wo cm me chahiye.
+2.5 m aur 0.75 m dono ke liye multiply karke dikhana sirf answer se samajh nahi aayega.
+
+27. Last slide ke liye conclusion chahiye wo ending wala part jaha presentation khatam karte hai.
+Topic hai school me plastic kam karna end me ek aisa kaam bolna jo students kal se kar sake.
+
+28. Noun ke notes bana raha hu examples chahiye matlab naming words wale example jinhe underline kar saku.
+Teen chote English sentence likho aur har sentence me bas nouns ke neeche line karo.
+
+29. Teacher se ek din aur kaise maangu matlab assignment dene ke liye bas ek extra din chahiye.
+Do line me politely likh do file kharab ho gayi hai kal submit kar dunga.
+
+30. Viva ki practice karni hai matlab oral exam jaisa aap teacher bano aur me jawab dunga.
+Evaporation pe ek easy sawal se shuru karo fir me jo bolu uske hisaab se agla puchna.
+
+
+Business & marketing
+
+1. Chai ki tapri ka naam chahiye shop name ya brand name matlab dukaan ko kya naam du.
+Chai word daal ke 10 naam do aur har naam bas do word ka ho.
+
+2. Sale ki post daalni hai matlab jo Sunday ka discount hai usi discount ki post.
+Saare shoes pe 20% off ka ek Insta caption do aur sirf Sunday hai ye clear hona chahiye.
+
+3. Bag me kitna bacha matlab profit kitna hua sab kharcha nikaal ke wo batao.
+₹450 me liya ₹620 me becha aur ₹30 packing ke diye wo packing bhi gin lena.
+
+4. Customer baar baar puch raha hai parcel kaha hai aur parcel abhi yahi hai abhi bheja hi nahi.
+Chota sa sorry message likho kal bhejenge bolna kal bhejenge matlab dispatch hoga delivery nahi.
+
+5. Logo ke neeche jo choti line hoti hai slogan ya tagline jo bhi kehte hai wo chahiye.
+Bakery me roz subah fresh bake karte hai 4 option do har ek 5 words ya usse kam.
+
+6. Is bottle ki details likh do matlab jaha bottle bechte hai us page ka product description.
+Blue 750 ml steel bottle hai screw cap hai bas do line me itna hi koi extra feature mat daalna.
+
+7. Stock ka confusion hai gaya hua maal aur wapas aaya hua maal mila ke ab bacha kitna hai?
+50 shirt thi 18 bechi aur 3 sahi condition me wapas aayi ab kitni bech sakta hu?
+
+8. Logon se puchna hai khaana kaisa laga matlab feedback ya chota sa review lena hai khaane ka.
+Taste quantity aur packing ke liye WhatsApp pe teen sawal do har cheez ka ek.
+
+9. Customer ko payment yaad dilana hai pichle week ka jo pending payment abhi bhi pending hai.
+₹1,250 Friday tak maangna pyaar se likhna aisa na lage gussa kar raha hu.
+
+10. Rate list chahiye menu card jaisa item ke saamne rate bas naam aur price chahiye.
+Chai ₹15 coffee ₹30 aur toast ₹25 hai sabse sasta pehle aur sabse mehenga last me rakhna.
+
+11. Kya post karu uska plan bana do content calendar jaisa roz roz kya daalu sochna padta hai.
+Flower shop ke liye Monday se Friday roz ek photo idea aur ek caption dena.
+
+12. Dukaan fir se open hai matlab renovation ke baad wapas khol rahe hai ye batana hai.
+Door pe lagane ke liye do line do Monday se wapas chalu subah 10 se raat 8.
+
+13. Review ka reply dena hai customer ne likha “Cake mast tha par naam galat likha tha.”
+Cake pasand aaya uska thanks aur galat naam ke liye sorry bolna reply me refund offer mat karna.
+
+14. Kaunsi deal achhi hai matlab same 12 cup lene pe kaha se kam paise lagenge wo dekhna hai.
+Ek ₹360 me 12 de raha hai dusra ₹165 me 6 dono ka 12 cup ka total compare karo.
+
+15. Poster ke words do bas poster pe jo likhna hai wo do design me khud kar lunga.
+Saturday 4 baje studio me free pottery demo hai ek line dost ko saath laane wali bhi daalna.
+
+16. Bio me kya likhu Insta bio matlab Instagram pe naam ke neeche jo chota sa aata hai?
+Surat me handmade candles bechta hu DM pe order leta hu pura bio 100 characters se kam rakhna.
+
+17. Red wala khatam hai red kurta sold out hai ek bhi red nahi bacha.
+Customer ko ek hi message me batao same size green me hai aur pucho green chalega kya.
+
+18. Bill bana raha hu total chahiye final wala total jo discount ke baad customer dega.
+3 notebook ₹40 ki aur 2 pen ₹10 ke per piece hai pure bill pe ₹15 ek hi baar kam karna.
+
+19. Logo ko kaise batau shift hue hai matlab dukaan ki jagah badli hai dukaan aur naam wahi hai?
+SMS likh do ab City Library ke saamne hai aur phone number wahi purana hai.
+
+20. Supplier se box ka bhaav chahiye quote ya quotation matlab kitne ka dega box wo puchna hai.
+100 aur 500 box ka rate alag alag maangna aur shipping usi rate me hai kya wo bhi puchna.
+
+21. Thank you note chahiye chota thank you card jo har order ke andar rakhte hai.
+Choti dukaan ko support karne ka thanks bolna aur naam haath se likhne ke liye jagah chhodna.
+
+22. Roz ka average order kitna hua matlab teeno din me barabar baantu to roz kitne orders hue?
+Monday 8 Tuesday zero Wednesday 10 Tuesday zero tha par Tuesday ko bhi din me ginna.
+
+23. Juice menu pe size ka naam sochna hai small medium large wahi small medium large boring lagta hai.
+Teen mazedaar naam chote se bade order me do aur saamne 200, 350 aur 500 ml sahi lagana.
+
+24. Dukaan lunch ke liye band hai matlab abhi band hai par bas lunch break hai aisa likhna hai.
+1 se 2 baje band aur 2 baje wapas chalu ka board English aur Gujarati dono me likho.
+
+25. FAQ chahiye wo common sawal jo customer baar baar same sawal puchte hai.
+Sirf Surat me delivery hai ₹40 charge hai do din lagte hai iske teen sawal jawab bana do.
+
+26. Plain mug se printed mug banne ki reel hai starting line chahiye hook matlab sabse pehle jo sunai dega.
+Teen alag line do har ek 8 words se choti end ka print kya hai wo reveal mat karna.
+
+27. Same type ki cheez ek saath kar do matlab shelf pe milti julti cheez saath me aani chahiye.
+Pen soap pencil shampoo chawal aur aata hai teen group banao aur har shelf ko naam do.
+
+28. Tiffin ka rate badhne wala hai matlab monthly tiffin ki price me thoda increase hai wo bolna hai.
+Abhi ₹2,200 hai 1 July se ₹2,400 hoga politely notice likho dono rate saaf dikhne chahiye.
+
+29. Poll daalna hai Insta pe wo vote wala jisme log tap karke bataye agla flavour kaunsa banaye.
+Mango aur chocolate hai ek mazedaar sawal aur bas yehi do option do.
+
+30. Meri ad thodi theek kar do bahut chillane jaisi lagti hai baar baar wahi bol rahi hai.
+“ABHI LO ABHI LO SIRF 5 BAG BACHE!!!” 5 bag wali baat rakhna exclamation mark hata dena.
+
+
+Careers & office work
+
+1. Interview ka intro de do wo tell me about yourself wala answer jisme apne baare me batate hai.
+Final year IT student hu do dosto ke saath library app banayi hai 30 second jitna rakhna.
+
+2. Resume me daalna hai CV me jaha likhte hai kaam pe kya kya kiya tha waha.
+Excel me roz 40 invoice check karta tha ek bullet me likho wo 40 ka number rehna chahiye.
+
+3. Pura email likh liya bas subject chahiye upar jo subject line hoti hai email ki wahi.
+Data analyst internship ke liye apply kar raha hu teen subject do email wapas mat likhna.
+
+4. Ek din ki chhutti chahiye bas Friday ko ek hi din ghar pe family function hai.
+Manager ko choti si request likho aur bolna Thursday ko jaane se pehle report puri kar dunga.
+
+5. Interview 11 baje hai aur exam bhi 11 baje hai to 11 baje interview me nahi aa paunga.
+HR se pucho usi din 3 baje aa sakta hu kya pehle puchna hai confirm nahi hua hai.
+
+6. Follow up bhejna hai reminder mail jaisa last week apply kiya tha ab tak koi reply nahi aaya.
+Design internship application ka status pucho 60 words se kam me aisa na lage jaldi macha raha hu.
+
+7. Team ko aaj ka kaam batana hai daily update ya status update bas aaj ka update.
+Slides ban gayi sales ke numbers ka wait hai kal chart daalunga teen bullet me likh do.
+
+8. Mera message rude lag raha hai wapas padhu to bohot rude lagta hai “File abhi bhejo.”
+Thoda politely likho par aaj 4 baje tak file maangna chaar tak chahiye hi chahiye.
+
+9. Meeting leni hai agenda chahiye matlab kya baat karu aur kis baat pe kitni der baat karu.
+Total 20 minute hai progress problems aur next steps rakhna time jod ke 20 hi hona chahiye.
+
+10. Notes se kaam ki list banao matlab kis ko kya karna hai wo mere notes se nikaalo.
+“Neha Monday vendor ko call karegi. Raj Tuesday budget bhejega. Venue fix nahi.” Last wala kisi ko assign mat karna.
+
+11. LinkedIn ki headline chahiye wo naam ke niche ek line jo profile kholne se pehle dikh jaati hai.
+Fresher hu SQL aur Excel seekh raha hu 3 version do beginner hu wo saaf rehna chahiye.
+
+12. Interview practice kare matlab aap mera interview lo jaise sach me interviewer leta hai waise?
+Receptionist ki job ke liye ek baar me ek sawal puchna har jawab ke baad feedback dena.
+
+13. Offer mana karna hai job offer ko na bolna hai par achhe se na bolna hai unhone bahut help ki.
+Unke time ke liye thanks bolna aur dusri job accept kar li hai wo kehna chaar line me.
+
+14. Nayi hu aaj first day hai group me sabko hi bolne ke liye kuch daalna hai.
+Team chat ke liye casual do line ka intro likho naam Mira hai design team join kar rahi hu.
+
+15. Galat attachment chala gaya mail sahi tha par mail me jo file lagayi wo galat file thi.
+Correction likho pehli file ignore kare aur is baar attach ki hui Budget_v2.xlsx use kare.
+
+16. Actual kitni der kaam kiya matlab office time me se break hata ke kitna working time hua?
+Subah 9:20 aaya shaam 6:05 gaya 45 minute lunch tha hour aur minute me batao.
+
+17. Monday chhutti pe hu wo automatic reply mail chahiye out of office wala jo apne aap jaata hai.
+Tuesday ko wapas aaunga urgent kaam ke liye Asha se baat kare phone number mat daalna.
+
+18. Certificate pe likhne layak bana do wo actual line jo certificate pe print hoti hai.
+Dev Shah ne May 2026 me six week ki marketing internship complete ki ek formal sentence me do.
+
+19. Interview ke end me wo puchte hai aapko kuch puchna hai to me unse kya puchu?
+Interviewer ke liye do sawal do ek training pe aur ek pehle mahine ke kaam pe.
+
+20. Boss ko bolna hai late ho jaunga matlab aaj roz wale time pe nahi pahuch paunga.
+Bus kharab ho gayi 10:30 tak pahuchne ki ummeed hai ek sentence ka message banao.
+
+21. Purane teacher se reference maangna hai matlab job ke form pe unka naam reference me de sakta hu kya?
+WhatsApp message likho pehle permission maangna aur trainee role ke liye hai wo batana.
+
+22. Do kaam hai actually teen hai pehle kya karu aur kaunsa kaam baad me kar sakta hu wo batao.
+Aaj Tuesday subah 9 hai 10 pe call dopahar 12 tak report Friday tak receipts file karni hai order me likho.
+
+23. Teammate ko thanks kaise bolu matlab jab help chahiye thi tab usne help ki uska credit dena hai.
+Riya ne demo se 10 minute pehle slides sahi ki group me daalne ko dil se ek line likho.
+
+24. Handover note banana hai agli shift wale ko pata chale kya ho gaya kya baaki hai wo wala note.
+Orders pack ho gaye labels print baaki hai chaabi Ravi ke paas hai done pending aur contact me baanto.
+
+25. Meeting invite chahiye launch ke baare me quick call ka invitation bas choti launch call hai.
+Wednesday 2 se 2:15 pm IST hai calendar ke liye title aur ek line do.
+
+26. Gap kaise explain karu graduation aur pehli job ke beech ka jo 6 mahine ka gap hai wo?
+Family ki dekhbhal ki thi do sentence me jawab do personal details me mat jaana.
+
+27. Checklist chahiye tick karne wali list joining ke din kya le jaana hai kuch bhool na jau.
+HR ne ID do photo aur bank form maanga hai bas inhi ke aage tick wala box lagao.
+
+28. Helped ka dusra word chahiye resume ki har line me helped helped helped likh diya hai.
+Helped ke paanch English option do team ko support kiya tha lead kiya aisa nahi lagna chahiye.
+
+29. Report ke liye thoda aur time maangna hai extension matlab deadline thodi aage karni hai.
+Thursday ko deni hai numbers late aaye Friday dopahar 12 tak ka time do line me politely maango.
+
+30. Skills ko group me baant do matlab jo ek type ki skills hai wo CV me ek hi heading me aani chahiye.
+Excel teamwork listening SQL PowerPoint aur time management hai bas do heading technical aur soft skills rakhna.
+
+
+
+Gujarati:- 
+અભ્યાસ અને પરીક્ષા
+
+1. ગુરુત્વાકર્ષણની વ્યાખ્યા વાંચું છું ને ફરી વાંચું છું પણ આ ગુરુત્વાકર્ષણ છે શું એ જ નથી સમજાતું.
+બસ ઝાડ પરથી કેરી પડે તો નીચે જ કેમ પડે એ એક દાખલાથી સમજાવોને.
+
+2. આજ રાતે વાંચવાનું ટાઇમટેબલ કહો કે પ્લાન કહો મારે બસ ક્યારે શું વાંચવું એ લખી આપો.
+સાતથી નવ એ બે જ કલાકમાં ગણિત અને અંગ્રેજી બંને રાખજો ને વચ્ચે એક વાર દસ મિનિટનો વિરામ આપજો.
+
+3. ૮૦૦ના ૧૫ ટકા કેટલા થાય એટલે આખા ૮૦૦માંથી પંદર ટકાનો જે ભાગ થાય એ કેટલો થાય?
+કેલ્ક્યુલેટર વગર જાતે ગણવું હોય તો કેમ ગણાય એ પણ નોટબુકમાં લખીએ એમ લખી આપો.
+
+4. હવામાન અને આબોહવામાં હું દર વખતે ગૂંચવાઈ જાઉં છું એકની જગ્યાએ બીજું બોલાઈ જાય છે.
+બંને વચ્ચેના ત્રણ જ તફાવત કોષ્ટકમાં લખી આપો મારે એ ત્રણ જ યાદ કરવાના છે.
+
+5. મારી અપૂર્ણાંકની નાની એવી ટેસ્ટ લો ને પરીક્ષા પહેલાં અપૂર્ણાંકના થોડા દાખલા ગણવા છે.
+પાંચ દાખલા એક એક કરીને પૂછજો પહેલાં મને જવાબ આપવા દેજો પછી જ કહેજો સાચો કે ખોટો.
+
+6. પરીક્ષા માટે જળચક્રનો જવાબ જોઈએ છે એ પાણી ઉપર જાય ને પાછું નીચે આવે એ ચક્રનો.
+ચાર માર્ક માટે લખી શકું એવો ચાર નાના મુદ્દામાં જ જવાબ લખી આપો.
+
+7. ગ્રહોનો ક્રમ યાદ રાખવો છે પણ કયા ગ્રહ પછી કયો ગ્રહ આવે એ જ ભૂલી જાઉં છું.
+એવું એક રમૂજી અંગ્રેજી વાક્ય બનાવો જેના શબ્દોના પહેલા અક્ષરથી સૂર્યથી શરૂ કરીને આઠેય ગ્રહનો ક્રમ યાદ રહે.
+
+8. “She go to college” લખું કે “she goes to college” લખું? પહેલાં go લખું પછી પાછું go કાઢીને goes કરું છું.
+સાચું વાક્ય લખી આપો ને એ જ કેમ સાચું છે એનો નિયમ એક જ લીટીમાં કહો.
+
+9. ફરી વાંચવા માટે પેલાં સવાલ જવાબવાળાં કાર્ડ જોઈએ છે એને ફ્લેશકાર્ડ કહે છે ને એવાં.
+છોડના ભાગો ઉપર છ બનાવો આગળ સવાલ અને પાછળ એ જ સવાલનો સાવ ટૂંકો જવાબ.
+
+10. પાણી બચાવવા વિશે ભાષણ છે મારે ખાલી ભાષણની શરૂઆત જોઈએ છે એટલે શરૂઆતમાં જે બોલવાનું હોય એટલું જ.
+શાળાની સભા માટે બે લીટી લખી આપો ને પહેલી લીટી સવાલથી શરૂ કરજો.
+
+11. મેં લખ્યું “Plants use sunlight to make food. They take in carbon dioxide and release oxygen.” જરા ટૂંકું કરી આપો ને.
+એક જ અંગ્રેજી વાક્યમાં એ જ વાત લખવી છે પણ બંને વાયુનાં નામ રહેવા જોઈએ.
+
+12. આહારશૃંખલા દોરવાની છે પેલું તીરવાળું ચિત્ર જેમાં કોણ કોને ખાય એ બતાવીએ છીએ.
+ઘાસ સાપ ને ઉંદર આ ત્રણ જ લો ને તીર કઈ બાજુથી કઈ બાજુ દોરાય એ બતાવો.
+
+13. મારી સરેરાશ ચકાસી આપો એટલે કે ૬૦ ૭૫ અને ૯૦ એ ત્રણ ગુણની જે સરેરાશ થાય એ.
+મારો જવાબ ૭૦ આવ્યો છે જો ૭૦ ખોટો હોય તો સાચી ગણતરી કરી કેટલો ફરક છે એ બતાવો.
+
+14. પાછો x પર અટક્યો છું પેલો x ની કિંમત શોધો એવો દાખલો છે ને એ જ.
+2x + 6 = 14 છે બસ પહેલો સંકેત આપીને અટકી જજો x મારે જાતે શોધવો છે.
+
+15. Scarce એટલે શું એટલે કે રોજબરોજની સાદી અંગ્રેજીમાં એ શબ્દનો અર્થ શું થાય?
+Scarce વાપરીને બે અંગ્રેજી વાક્ય આપો એક પાણી વિશે ને એક સમય વિશે બંનેમાં એ શબ્દ મૂકજો.
+
+16. વિજ્ઞાનના પ્રોજેક્ટનું નામ જોઈએ એટલે ઉપર મોટા અક્ષરે લખીએ એ શીર્ષક જ જોઈએ.
+બોટલથી વરસાદનું પાણી ભેગું કરીએ છીએ પાંચ નામ આપો દરેક નામ છ શબ્દથી ઓછું રાખજો.
+
+17. મારે હોમવર્કની વિરુદ્ધ બોલવાનું છે એટલે શનિ રવિમાં હોમવર્ક ન આપવું જોઈએ એ તરફથી.
+ત્રણ કારણ આપો ને કોઈ કહે કે મહાવરો જરૂરી છે તો એને શું કહું એનો એક જવાબ પણ આપો.
+
+18. આ બધું ક્રમમાં ગોઠવી આપો સમયરેખા જેવું પહેલાં શું થયું ને પછી શું થયું એ રીતે.
+૧૯૪૭ આઝાદી, ૧૯૩૦ દાંડીકૂચ ને ૧૯૪૨ ભારત છોડો છે દરેક ઘટના પાસે વર્ષ પણ રાખજો.
+
+19. થોડા શબ્દોના ઊંધા અર્થ જોઈએ એટલે વિરુદ્ધ અર્થવાળા શબ્દો જેને વિરુદ્ધાર્થી કહીએ એ.
+Ancient, narrow, noisy અને empty ની બાજુમાં એક એક વિરુદ્ધાર્થી અંગ્રેજીમાં લખી આપો.
+
+20. પ્રયોગપોથીમાં હેતુ લખવાનો છે ખાલી એ હેતુ કે ઉદ્દેશ જે પ્રયોગની ઉપર આવે એ જ.
+ગરમ પાણીમાં ખાંડ ઠંડા પાણી કરતાં જલદી ઓગળે છે કે કેમ એ તપાસવું છે એક લીટીનો હેતુ આપો.
+
+21. બાર પાઠ બાકી છે આખા બાર ને પરીક્ષા આડે ત્રણ જ દિવસ રહ્યા છે.
+ત્રણેય દિવસે સરખા પાઠ વહેંચી દો ને ત્રીજા દિવસનો છેલ્લો કલાક બધું ફરી વાંચવા ખાલી રાખજો.
+
+22. નાના ભાઈએ પૂછ્યું પડછાયો કેમ પડે એટલે તડકામાં ચાલીએ ત્યારે પડછાયો સાથે કેમ ચાલે?
+છ વર્ષનો છે એને ટોર્ચ ને એક રમકડું બસ આ બે વસ્તુથી કેમ સમજાવું?
+
+23. એમસીક્યુ જોઈએ છે પેલા વિકલ્પવાળા પ્રશ્નો જેમાં સાચો વિકલ્પ પસંદ કરવાનો હોય છે.
+સૂર્યમંડળ પર ચાર સવાલ દરેકના ચાર વિકલ્પ ને બધા જવાબ એકસાથે સાવ છેલ્લે આપજો.
+
+24. ૩, ૬, ૧૨, ૨૪ પછી શું આવશે એટલે આ ક્રમમાં ૨૪ની આગળ કઈ સંખ્યા આવશે?
+ખરેખર તો આગળની બે સંખ્યા કહો બંને ને કયો નિયમ વાપર્યો એ પણ કહેજો.
+
+25. There, their અને they’re માં ગૂંચવણ થાય છે કારણ કે ત્રણેય સાંભળવામાં સરખા સાવ સરખા લાગે છે.
+એક જ અંગ્રેજી વાક્યમાં ત્રણેય વાપરો ને એ ત્રણેય શબ્દ ઘાટા અક્ષરમાં લખજો.
+
+26. મીટરમાંથી સેન્ટિમીટર કરવા છે એટલે મારી પાસે લંબાઈ મીટરમાં છે એ સેમીમાં જોઈએ.
+૨.૫ મીટર અને ૦.૭૫ મીટર બંનેનો ગુણાકાર કરીને બતાવજો ખાલી જવાબથી નહીં સમજાય.
+
+27. છેલ્લી સ્લાઇડ માટે તારણ જોઈએ પેલો અંતનો ભાગ જ્યાં પ્રેઝન્ટેશન પૂરું કરીએ એ.
+વિષય છે શાળામાં પ્લાસ્ટિક ઓછું કરવું અંતે એવું એક કામ કહેજો જે વિદ્યાર્થીઓ કાલથી કરી શકે.
+
+28. નામ વિશે નોંધ બનાવું છું દાખલા જોઈએ એટલે કે નામવાળા એવા દાખલા જેમાં નીચે લીટી કરી શકું.
+ત્રણ ટૂંકાં અંગ્રેજી વાક્ય લખીને દરેકમાં ફક્ત નામની નીચે લીટી કરજો.
+
+29. શિક્ષક પાસે એક દિવસ વધુ કેમ માગું એટલે અસાઇનમેન્ટ આપવા માટે ખાલી એક દિવસ વધારે જોઈએ છે?
+બે લીટીમાં વિનયથી લખી આપો કે ફાઇલ બગડી ગઈ છે કાલે જમા કરાવી દઈશ.
+
+30. મારે વાઇવાની પ્રેક્ટિસ કરવી છે એટલે મૌખિક પરીક્ષા જેવી તમે શિક્ષક બનો ને હું જવાબ આપું.
+બાષ્પીભવન પર એક સહેલો સવાલ પૂછો પછી હું જે કહું એ પ્રમાણે આગળનો સવાલ પૂછજો.
+
+
+વેપાર અને માર્કેટિંગ
+
+1. ચાની લારીનું નામ જોઈએ દુકાનનું નામ કે બ્રાન્ડનું નામ એટલે લારીને શું નામ આપું?
+ચા શબ્દ વાપરીને દસ નામ આપો ને દરેક નામ બે જ શબ્દનું રાખજો.
+
+2. સેલની પોસ્ટ મૂકવી છે એટલે રવિવારે જે છૂટ આપીએ છીએ એ જ છૂટ વિશેની પોસ્ટ.
+બધાં જૂતાં પર ૨૦% છૂટનું એક ઇન્સ્ટા કેપ્શન આપો ને ફક્ત રવિવારે છે એ ચોખ્ખું લખજો.
+
+3. થેલીમાં કેટલા બચ્યા એટલે બધો ખર્ચ કાઢીને નફો કેટલો થયો એ ગણો ને.
+₹૪૫૦માં લીધી ₹૬૨૦માં વેચી ને ₹૩૦ પેકિંગના આપ્યા એ પેકિંગ પણ ગણજો.
+
+4. ગ્રાહક વારંવાર પૂછે છે પાર્સલ ક્યાં છે ને પાર્સલ હજી અહીં જ છે મોકલ્યું જ નથી.
+માફીનો ટૂંકો મેસેજ લખો કાલે મોકલીશું કહેજો કાલે રવાના થશે પહોંચશે એવું નહીં.
+
+5. લોગોની નીચે પેલી નાની લીટી હોય છે ને સૂત્ર કે ટૅગલાઇન જે કહો એ જોઈએ.
+બેકરીમાં રોજ સવારે તાજું બનાવીએ છીએ ચાર વિકલ્પ આપો દરેકમાં પાંચ કે ઓછા શબ્દ રાખજો.
+
+6. આ બોટલની વિગત લખી આપો એટલે જ્યાં બોટલ વેચીએ એ પાનાં પરનું વર્ણન.
+વાદળી રંગની ૭૫૦ મિલીની સ્ટીલ બોટલ છે ને ફેરવીને બંધ કરવાનું ઢાંકણ છે બે લીટીમાં આટલું જ લખજો.
+
+7. સ્ટોકમાં ગૂંચવણ છે ગયેલો માલ ને પાછો આવેલો માલ બધું ગણીને હવે કેટલો બાકી છે?
+૫૦ શર્ટ હતાં ૧૮ વેચ્યાં ને ૩ સારાં શર્ટ પાછાં આવ્યાં હવે કેટલાં વેચી શકું?
+
+8. લોકોને પૂછવું છે જમવાનું કેવું લાગ્યું એટલે જમવા વિશે એમનો અભિપ્રાય કે પ્રતિભાવ લેવો છે.
+સ્વાદ જથ્થો ને પેકિંગ માટે વોટ્સએપના ત્રણ સવાલ આપો દરેકનો એક સવાલ.
+
+9. ગ્રાહકને પૈસાની યાદ અપાવવી છે ગયા અઠવાડિયાના જે પૈસા બાકી હતા એ હજી બાકી છે.
+શુક્રવાર સુધીમાં ₹૧,૨૫૦ માગજો હળવાશથી લખજો એવું ન લાગે કે હું ગુસ્સે છું.
+
+10. ભાવપત્રક જોઈએ મેનુ જેવું વસ્તુની સામે ભાવ એટલે ખાલી નામ ને ભાવ જોઈએ.
+ચા ₹૧૫ કોફી ₹૩૦ ને ટોસ્ટ ₹૨૫ છે સૌથી સસ્તું પહેલાં ને મોંઘું છેલ્લે રાખજો.
+
+11. શું મૂકવું એનો પ્લાન બનાવી દો કેલેન્ડર જેવું રોજ રોજ શું પોસ્ટ કરું એ વિચારવું પડે છે.
+ફૂલની દુકાન માટે સોમથી શુક્ર રોજ ફોટાનો એક વિચાર ને એક કેપ્શન આપજો.
+
+12. દુકાન ફરી ચાલુ છે એટલે અંદરનું કામ પત્યું ને હવે પાછી ખોલીએ છીએ એ જણાવવું છે.
+દરવાજે લગાડવા બે લીટી આપો સોમવારથી ફરી ચાલુ સવારે ૧૦થી રાતે ૮ સુધી.
+
+13. રિવ્યૂનો જવાબ આપવો છે ગ્રાહકે લખ્યું કે કેક સરસ હતી પણ નામ ખોટું લખ્યું હતું.
+કેક ગમી એનો આભાર ને નામ ખોટું લખાયું એની માફી માગજો જવાબમાં પૈસા પાછા આપવાની વાત ન કરશો.
+
+14. કઈ ઓફર સારી એટલે સરખા બાર કપ લેવા હોય તો ક્યાં ઓછા પૈસા થાય એ જોવું છે.
+એક ₹૩૬૦માં ૧૨ આપે છે બીજો ₹૧૬૫માં ૬ આપે છે બંનેના ૧૨ કપનો ભાવ સરખાવો.
+
+15. પોસ્ટર માટે લખાણ આપો બસ પોસ્ટર પર શું લખું એ આપો ડિઝાઇન હું જાતે કરીશ.
+શનિવારે સાંજે ૪ વાગ્યે સ્ટુડિયોમાં મફત માટીકામનું નિદર્શન છે મિત્રને સાથે લાવવાની એક લીટી પણ ઉમેરજો.
+
+16. બાયોમાં શું લખું ઇન્સ્ટા બાયો એટલે ઇન્સ્ટાગ્રામમાં નામની નીચે પેલું નાનું આવે એમાં?
+સુરતમાં હાથથી બનાવેલી મીણબત્તી વેચું છું ઓર્ડર ડીએમમાં લઉં છું આખો બાયો ૧૦૦ અક્ષરથી ટૂંકો રાખજો.
+
+17. લાલ વાળો ખલાસ છે લાલ કુર્તો વેચાઈ ગયો એક પણ લાલ નથી બચ્યો.
+ગ્રાહકને એક જ મેસેજમાં કહો એ જ સાઇઝ લીલામાં છે ને પૂછો લીલો ચાલશે કે કેમ.
+
+18. બિલ બનાવું છું કુલ રકમ જોઈએ છેલ્લે છૂટ આપ્યા પછી ગ્રાહકે આપવાની થાય એ રકમ.
+૩ નોટબુક નંગના ₹૪૦ ને ૨ પેન નંગના ₹૧૦ છે આખા બિલમાંથી ₹૧૫ એક જ વાર ઓછા કરજો.
+
+19. લોકોને કેમ કહું કે દુકાન ખસેડી છે એટલે જગ્યા બદલી છે પણ દુકાન એ જ ને નામ પણ એ જ?
+એસએમએસ લખો હવે સિટી લાઇબ્રેરીની સામે છીએ ને ફોન નંબર જૂનો એ જ છે.
+
+20. સપ્લાયર પાસે બોક્સનો ભાવ જોઈએ ક્વોટેશન કહો કે ભાવ કહો કેટલામાં આપશે એ પૂછવું છે.
+૧૦૦ ને ૫૦૦ બોક્સનો ભાવ અલગ માગજો ને એ ભાવમાં મોકલવાનું ભાડું આવે છે કે કેમ એ પણ પૂછજો.
+
+21. આભારની નાની ચિઠ્ઠી જોઈએ થેંક યુ કાર્ડ જેવું જે દરેક ઓર્ડરમાં મૂકીએ એ.
+નાની દુકાનને ટેકો આપવા બદલ આભાર માનજો ને હાથે નામ લખવા જગ્યા ખાલી રાખજો.
+
+22. રોજના સરેરાશ કેટલા ઓર્ડર થયા એટલે ત્રણેય દિવસમાં સરખા વહેંચું તો રોજના કેટલા થાય?
+સોમવારે ૮ મંગળવારે શૂન્ય બુધવારે ૧૦ મંગળવારે શૂન્ય હતું તોય મંગળવારને ગણજો.
+
+23. જ્યૂસના મેનુમાં સાઇઝનાં નામ જોઈએ નાનું મધ્યમ મોટું એનાં એ જ નામ કંટાળાજનક લાગે છે.
+ત્રણ મજાનાં નામ નાનાથી મોટા ક્રમમાં આપો ને સામે ૨૦૦ ૩૫૦ ને ૫૦૦ મિલી યોગ્ય રીતે લખજો.
+
+24. દુકાન જમવા માટે બંધ છે એટલે અત્યારે બંધ છે પણ ખાલી જમવાની રજા છે એમ લખવું છે.
+બપોરે ૧થી ૨ બંધ ને ૨ વાગ્યે ફરી ચાલુ એવું બોર્ડ અંગ્રેજી ને ગુજરાતી બંનેમાં લખી આપો.
+
+25. પેલા વારંવાર પૂછાતા પ્રશ્નો જોઈએ એફએક્યુ એટલે ગ્રાહકો ફરી ફરીને પૂછે એ જ સવાલ.
+ખાલી સુરતમાં ડિલિવરી છે ₹૪૦ ચાર્જ છે બે દિવસ લાગે છે એના ત્રણ સવાલ જવાબ બનાવી આપો.
+
+26. સાદા મગમાંથી પ્રિન્ટવાળો મગ બને એની રીલ છે શરૂઆતની લીટી જોઈએ એટલે સૌ પહેલાં જે સંભળાય એ.
+ત્રણ જુદી લીટી આપો દરેક આઠ શબ્દથી ટૂંકી છેલ્લે કઈ પ્રિન્ટ છે એ કહી ન દેતા.
+
+27. સરખી વસ્તુઓ ભેગી કરી આપો એટલે શેલ્ફ પર એક જાતની વસ્તુ એકસાથે આવે એમ.
+પેન સાબુ પેન્સિલ શેમ્પૂ ચોખા ને લોટ છે ત્રણ જૂથ બનાવો ને દરેક શેલ્ફને નામ આપો.
+
+28. ટિફિનનો ભાવ વધવાનો છે એટલે માસિક ટિફિનની કિંમતમાં થોડો વધારો છે એ કહેવું છે.
+અત્યારે ₹૨,૨૦૦ છે ૧ જુલાઈથી ₹૨,૪૦૦ થશે વિનયથી સૂચના લખો બંને ભાવ ચોખ્ખા દેખાય એમ.
+
+29. ઇન્સ્ટા પર મત લેવાનો છે પેલું પોલ જેમાં લોકો દબાવીને કહે કે હવે કયો સ્વાદ બનાવીએ.
+કેરી ને ચોકલેટ છે એક મજાનો સવાલ ને બસ આ જ બે વિકલ્પ આપો.
+
+30. મારી જાહેરાત જરા સુધારી આપો બહુ બૂમો પાડતી હોય એવી લાગે છે વારંવાર એ જ કહે છે.
+“હમણાં લો હમણાં લો ફક્ત ૫ થેલી બાકી!!!” પાંચ થેલીની વાત રાખજો ઉદ્ગારચિહ્ન કાઢી નાખજો.
+
+
+નોકરી અને ઓફિસનાં કામ
+
+1. ઇન્ટરવ્યૂ માટે પરિચય આપો ને પેલું તમારા વિશે કહો ત્યારે પોતાનો પરિચય આપીએ એ.
+આઈટીના છેલ્લા વર્ષમાં છું બે મિત્રો સાથે લાઇબ્રેરીની એપ બનાવી છે ત્રીસ સેકન્ડ જેટલું રાખજો.
+
+2. રિઝ્યૂમેમાં મૂકવું છે સીવીમાં જ્યાં નોકરીમાં શું કામ કર્યું એ લખીએ છીએ ત્યાં.
+એક્સેલમાં રોજ ૪૦ બિલ તપાસતો હતો એક મુદ્દામાં લખો ને ૪૦નો આંકડો રાખજો.
+
+3. આખો ઈમેલ લખી લીધો બસ વિષય જોઈએ ઉપર પેલી સબ્જેક્ટ લાઇન હોય છે એ જ.
+ડેટા એનાલિસ્ટની ઇન્ટર્નશિપ માટે અરજી કરું છું ત્રણ વિષય આપો ઈમેલ ફરી ન લખતા.
+
+4. એક દિવસની રજા જોઈએ બસ શુક્રવારે એક જ દિવસ ઘરે પ્રસંગ છે.
+મેનેજરને ટૂંકી વિનંતી લખો ને કહેજો ગુરુવારે જતાં પહેલાં રિપોર્ટ પૂરો કરી દઈશ.
+
+5. ઇન્ટરવ્યૂ ૧૧ વાગ્યે છે ને પરીક્ષા પણ ૧૧ વાગ્યે છે એટલે ૧૧ વાગ્યે ઇન્ટરવ્યૂમાં નહીં આવી શકું.
+એચઆરને પૂછો એ જ દિવસે બપોરે ૩ વાગ્યે આવી શકું કે કેમ હજી પૂછવાનું છે નક્કી નથી થયું.
+
+6. ફરી ઈમેલ કરવો છે યાદ અપાવવા જેવો ગયા અઠવાડિયે અરજી કરી હતી હજી જવાબ નથી આવ્યો.
+ડિઝાઇન ઇન્ટર્નશિપની અરજી ક્યાં સુધી પહોંચી એ ૬૦ શબ્દથી ઓછામાં પૂછો ઉતાવળ કરતો હોઉં એવું ન લાગે.
+
+7. ટીમને આજનું કામ જણાવવું છે ડેઇલી અપડેટ કે સ્ટેટસ અપડેટ બસ આજનો અહેવાલ.
+સ્લાઇડ બની ગઈ વેચાણના આંકડાની રાહ છે કાલે ચાર્ટ ઉમેરીશ ત્રણ મુદ્દામાં લખી આપો.
+
+8. મારો મેસેજ ફરી વાંચું તો બહુ તોછડો લાગે છે “ફાઇલ હમણાં મોકલો.”
+જરા નમ્રતાથી લખો પણ આજે ચાર વાગ્યા સુધીમાં ફાઇલ માગજો ચાર સુધીમાં તો જોઈએ જ.
+
+9. મીટિંગ લેવાની છે કાર્યસૂચિ જોઈએ એટલે શું વાત કરું ને કઈ વાત પર કેટલી વાર વાત કરું.
+કુલ ૨૦ મિનિટ છે પ્રગતિ મુશ્કેલી ને આગળનાં કામ રાખજો બધો સમય મળીને ૨૦ જ થાય.
+
+10. નોંધમાંથી કામની યાદી બનાવો એટલે કોને શું કરવાનું છે એ મારી નોંધમાંથી કાઢો.
+“નેહા સોમવારે વેપારીને ફોન કરશે. રાજ મંગળવારે બજેટ મોકલશે. સ્થળ નક્કી નથી.” છેલ્લું કામ કોઈને સોંપશો નહીં.
+
+11. લિંક્ડઇન માટે મથાળું જોઈએ નામ નીચે એ એક લીટી જે પ્રોફાઇલ ખોલતાં પહેલાં દેખાય છે.
+હમણાં જ ભણવાનું પૂરું કર્યું છે SQL ને Excel શીખું છું ત્રણ વિકલ્પ આપો શરૂઆત છે એ સાચું દેખાવું જોઈએ.
+
+12. ઇન્ટરવ્યૂની પ્રેક્ટિસ કરીએ એટલે તમે મારો ઇન્ટરવ્યૂ લો ખરેખર લેતા હોય એવી રીતે?
+રિસેપ્શનિસ્ટની નોકરી માટે એક વખતે એક સવાલ પૂછજો મારા દરેક જવાબ પછી સૂચન આપજો.
+
+13. ઓફર નકારવી છે નોકરીની ઓફરને ના કહેવી છે પણ સરસ રીતે ના કહેવી છે એમણે ઘણી મદદ કરી છે.
+એમના સમય બદલ આભાર માનજો ને બીજી નોકરી સ્વીકારી છે એ કહેજો ચાર લીટીમાં.
+
+14. આજે પહેલો દિવસ છે નવી આવી છું ને ગ્રુપમાં બધાને હેલો કહેવા કંઈક લખવું છે.
+ટીમની ચેટ માટે હળવી બે લીટી લખો નામ મીરા છે ડિઝાઇન ટીમમાં જોડાઉં છું.
+
+15. ખોટી ફાઇલ મોકલાઈ ગઈ ઈમેલ સાચો હતો પણ ઈમેલ સાથે જોડેલી ફાઇલ ખોટી હતી.
+સુધારો લખો પહેલી ફાઇલ ગણકારવી નહીં ને આ વખતે જોડેલી Budget_v2.xlsx વાપરવી.
+
+16. ખરેખર કેટલો સમય કામ કર્યું એટલે ઓફિસના સમયમાંથી વિરામ કાઢીએ તો કેટલો સમય થયો?
+સવારે ૯:૨૦એ આવ્યો સાંજે ૬:૦૫એ ગયો ૪૫ મિનિટ જમવામાં ગઈ કલાક ને મિનિટમાં કહો.
+
+17. સોમવારે રજા પર છું પેલો આપમેળે જતો જવાબ જોઈએ ઓફિસમાં નથી એવો ઈમેલ.
+મંગળવારે પાછો આવીશ તાત્કાલિક કામ માટે આશાનો સંપર્ક કરે ફોન નંબર ન મૂકતા.
+
+18. સર્ટિફિકેટમાં લખી શકાય એવું બનાવી આપો એટલે પ્રમાણપત્રમાં જે વાક્ય છપાય એ.
+દેવ શાહે મે ૨૦૨૬માં છ અઠવાડિયાની માર્કેટિંગ ઇન્ટર્નશિપ પૂરી કરી એક ઔપચારિક વાક્યમાં લખો.
+
+19. ઇન્ટરવ્યૂના અંતે એ પૂછે કે તમારે કંઈ પૂછવું છે ત્યારે હું એમને શું પૂછું?
+ઇન્ટરવ્યૂ લેનાર માટે બે સવાલ આપો એક તાલીમ પર ને એક પહેલા મહિનાના કામ પર.
+
+20. સાહેબને કહેવું છે મોડું થશે એટલે આજે રોજના સમયે નહીં પહોંચી શકું.
+બસ બગડી ગઈ છે સવારે ૧૦:૩૦ સુધીમાં પહોંચવાની આશા છે એક વાક્યનો મેસેજ બનાવો.
+
+21. જૂના શિક્ષકને રેફરન્સ માટે પૂછવું છે એટલે નોકરીના ફોર્મમાં એમનું નામ સંદર્ભ તરીકે આપી શકું કે કેમ?
+વોટ્સએપ મેસેજ લખો પહેલાં પરવાનગી માગજો ને તાલીમાર્થીની જગ્યા માટે છે એ કહેજો.
+
+22. બે કામ છે ખરેખર તો ત્રણ છે પહેલાં શું કરું ને કયું કામ પછી કરી શકું એ કહો.
+આજે મંગળવાર સવારે ૯ છે ૧૦ વાગ્યે ફોન બપોરે ૧૨ સુધી રિપોર્ટ શુક્રવાર સુધી રસીદ ગોઠવવાની છે ક્રમમાં લખો.
+
+23. ટીમની મિત્રનો આભાર કેમ માનું એટલે જરૂર હતી ત્યારે મદદ કરી એનો યશ એને આપવો છે.
+રિયાએ ડેમોની દસ મિનિટ પહેલાં સ્લાઇડ સુધારી ગ્રુપમાં મૂકવા દિલથી એક લીટી લખો.
+
+24. કામ સોંપવાની નોંધ જોઈએ બીજી પાળીવાળાને ખબર પડે શું થયું ને શું બાકી છે એ નોંધ.
+ઓર્ડર પેક છે લેબલ છાપવાનાં બાકી છે ચાવી રવિ પાસે છે પૂરું બાકી ને સંપર્ક એમ વહેંચો.
+
+25. મીટિંગનું આમંત્રણ જોઈએ લોન્ચ વિશે ટૂંકી વાત કરવા માટે ખાલી નાનો ફોન છે.
+બુધવારે બપોરે ૨થી ૨:૧૫ ભારતીય સમય છે કેલેન્ડર માટે શીર્ષક ને એક લીટી આપો.
+
+26. ગાળો કેમ સમજાવું ભણતર પૂરું થયા ને પહેલી નોકરી વચ્ચે છ મહિનાનો જે ગાળો છે એ?
+પરિવારની સંભાળ રાખી હતી બે વાક્યમાં જવાબ આપો ખાનગી વાતો ન લખતા.
+
+27. ચેકલિસ્ટ જોઈએ ખરું કરવાની યાદી પહેલા દિવસે શું લઈ જવું એ ભૂલી ન જાઉં એટલે.
+એચઆરે ઓળખપત્ર બે ફોટા ને બેંકનું ફોર્મ માગ્યું છે બસ એની આગળ ખરું કરવા માટે ખાનું મૂકો.
+
+28. Helped માટે બીજો શબ્દ જોઈએ રિઝ્યૂમેની દરેક લીટીમાં helped helped helped લખાઈ ગયું છે.
+Helped ના પાંચ અંગ્રેજી વિકલ્પ આપો ટીમને મદદ કરી હતી આગેવાની લીધી હોય એવું ન લાગવું જોઈએ.
+
+29. રિપોર્ટ માટે થોડો સમય વધારે માગવો છે એટલે છેલ્લી તારીખ થોડી આગળ કરાવવી છે.
+ગુરુવારે આપવાનો છે આંકડા મોડા આવ્યા શુક્રવારે બપોરે ૧૨ સુધીનો સમય બે લીટીમાં નમ્રતાથી માગો.
+
+30. મારી કુશળતા જૂથમાં વહેંચી આપો એટલે એક જાતની આવડત સીવીમાં એક જ મથાળા હેઠળ આવે.
+Excel ટીમવર્ક સાંભળવું SQL PowerPoint ને સમયનું આયોજન છે બે જ મથાળાં ટેક્નિકલ ને સોફ્ટ સ્કિલ્સ રાખજો.
+
+
+

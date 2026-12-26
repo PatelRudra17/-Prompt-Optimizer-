@@ -1,0 +1,254 @@
+# Which parts of real_prompts.txt only repeat an earlier idea and can be deleted.
+# Format:  prompt number: part || part      A prompt that is not listed has nothing to delete.
+## English
+1: like a normal button, a clickable button that users can click
+2: sign-in page or user authentication page, whatever you call it || just simple login functionality
+3: like if I give two numbers then it should add both numbers || sum or addition result
+4: a webpage or a simple web page || exactly in the middle of the page
+5: search box, search field or whatever it is called || for that particular thing
+6: repeated values or same values || Like if one number is coming again and again multiple times then
+7: the background colour of my webpage actually || completely black, like a dark black background || in white colour
+8: like which type of number it is || just tell me even or odd
+9: store my information and keep my records
+10: review my code, analyze my code || , mistakes and bugs
+## Hinglish
+1: matlab ek normal button jo click karne wala button hota hai || ek message aana chahiye matlab
+2: sign in page ya fir authentication wala page jo bhi bolte hai usko || matlab simple sa login karna hai
+3: matlab addition kare dono number ka sum nikale || output me result me
+4: jo baar baar repeat ho rahe hai || repeated duplicate
+5: matlab website ke piche ka jo background hai uska colour || dark black matlab pura black colour hona chahiye
+6: Matlab me jo bhi name input me du wahi same name output me print hona chahiye jo mene input me diya tha.
+7: matlab image upload ya picture upload karne ka feature || wahi par
+8: dekho samjho kaha problem hai || solve karke
+9: matlab remove karne ka option || delete ho jana chahiye matlab
+10: basic || ekdam simple wala calculator || addition || subtraction || multiplication || division
+## Gujarati
+1: એટલે કે એક સામાન્ય સાદું બટન જેની ઉપર ક્લિક કરી શકાય એવું બટન || બસ હેલો જ દેખાવું જોઈએ
+2: એટલે કે સાઇન ઇન પેજ અથવા તો યુઝર લોગિન કરવાનું પેજ જેને પણ કહેવાય એ
+3: એટલે કે બન્ને નંબર પ્લસ થાય અને એનો સરવાળો મળે || રિઝલ્ટમાં
+4: ઘણી બધી વાર || એટલે કે ડુપ્લિકેટ નંબર આવે છે
+5: એટલે કે વેબસાઇટની પાછળ જે રંગ દેખાય છે એ બેકગ્રાઉન્ડનો કલર બદલવો છે || એનો કલર કાળો કરવો છે એટલે કે || બ્લેક
+6: એટલે કે હું જે નામ ઇનપુટમાં આપું એ જ નામ મને આઉટપુટમાં પાછું પ્રિન્ટ કરીને બતાવવું જોઈએ.
+7: એટલે કે ઇમેજ અથવા પિક્ચર અપલોડ કરવાની સુવિધા જોઈએ છે
+8: શું એરર છે
+9: એટલે કે ડેટા કાઢી શકું અથવા રિમૂવ કરી શકું || એટલે કે પાછો ના દેખાવો જોઈએ
+10: સિમ્પલ || સામાન્ય કેલ્ક્યુલેટર જ જોઈએ છે || એટલે પ્લસ || એટલે માઇનસ || એટલે મલ્ટિપ્લાય || એટલે ડિવિઝન
+## English 2
+1: and then reading it again
+2: a study plan, basically a little schedule || only those two hours
+3: I mean out of the full 800 how much would just the 15 percent part be
+4: like I know they’re different but I keep saying one when I mean the other || just three rows so I can learn those three
+5: just a few questions to test myself on fractions
+6: you know how water goes up and comes back down again || something I can actually write for four marks
+7: and I keep forgetting which planet comes after which planet
+8: I keep writing go and then changing go to goes. || one simple line
+9: those question and answer cards, I think they’re called
+10: the opening bit before the actual talk
+11: like make it shorter || , one sentence
+12: that little diagram with arrows showing what eats what
+13: I mean the average marks I got from these marks
+14: that find x question where you have to find what number x is
+15: I mean what does that word actually mean || so I see it used both ways
+16: a title really, just the title that goes on top of the project
+17: like I’m on the side that says we shouldn’t get homework on weekends
+18: what happened first and then what happened next
+19: like the reverse meaning words, antonyms I think they’re called
+20: only that aim or objective part at the top of the experiment
+21: twelve whole chapters
+22: like why a shadow comes along when we walk in the sun
+23: those multiple choice questions where you pick the right answer from the options
+24: I mean the next number after 24 in this number pattern || two of them
+25: exactly the same
+26: like convert the length I have in metres into cm
+27: the ending part where we finish our presentation and wrap it up
+28: actual examples of naming words that I can underline
+29: just one extra day
+31: a shop name or brand name, basically what I should call it
+32: like a discount post about the discount we’re giving
+33: like how much I actually made after paying what I paid for the bag
+34: it hasn’t even gone out yet
+35: or tagline or whatever that little line is called
+37: like what’s left in stock after all the things that went out and came back
+38: like feedback or a little review of the food
+39: the pending payment that’s still pending
+40: just names and prices really
+41: like a content calendar so I don’t have to think of what to post every day
+42: like reopened, back open
+43: a customer review
+44: which deal actually costs me less
+45: just the text I should put on a poster
+46: my Insta bio, that tiny bit under my name
+47: there’s literally no red left
+48: the final total
+49: like we moved the shop
+50: a quote or quotation, basically how much he’ll charge me
+51: a little thank you card
+52: I mean if I spread the orders across all the days equally
+53: just small medium large
+54: like it’s closed now but it’s only a lunch break
+55: FAQs, like the common questions customers ask again and again
+56: the hook people hear first
+57: like put similar items together so similar stuff is together
+60: because right now it’s just shouting the same thing
+61: that tell me about yourself answer where I introduce myself
+62: my CV, under that section where I write what I did at work
+63: the subject line at the top of that email
+64: just a single day of leave
+65: so I can’t be at the interview at 11
+66: like a reminder email
+67: a daily update or status update, just today’s work update
+68: like really rude when I read it back || I do need it by four
+69: like what to talk about and how long to talk about each thing
+70: like pull out who has to do what from what I wrote down
+71: the one line people see under my name before they open my profile
+72: I mean you interview me like a real person taking my interview
+75: the email is right but the file I attached to the email is the wrong file
+76: like actual work hours
+77: the out of office reply that goes out on its own
+78: like the actual sentence printed on the certificate
+80: running late, basically I won’t reach at my normal time
+83: like give her credit for helping me when I really needed help
+84: that note you leave for the next person so they know what’s done and what’s left
+85: just a short launch call
+87: a tick list
+89: an extension, basically move my deadline a little further
+90: like put the skills that go together under the same heading
+## Hinglish 2
+1: baar baar padh raha hu
+2: ya study plan bolo ya schedule bolo
+3: matlab pure 800 me se jo 15 taka wala hissa hai wo kitna aayega
+4: ek ki jagah dusra bol deta hu har baar || bas teen hi yaad karne hai
+6: wo paani upar jaata hai fir neeche aata hai wala cycle || jo me exam me 4 marks ke liye likh saku
+7: konse planet ke baad konsa aata hai
+8: Pehle go likhta hu fir go ko goes kar deta hu.
+9: question answer wale cards
+10: matlab shuru me jo bolte hai wahi
+11: short karke
+12: wo arrow wala diagram jisme dikhate hai kaun kisko khaata hai
+13: in marks ka jo average niklega wo
+14: wo x ki value nikalo wala sawal hai na wahi
+15: iska meaning kya hoga
+16: matlab title jo project ke upar bade me likhte hai wo naam
+17: us side se bolna hai
+18: pehle kya hua uske baad kya hua waise
+19: opposite words ya antonyms jo bhi bolte hai
+20: khali aim ya objective jo experiment ke upar aata hai wahi
+21: pure baarah
+22: matlab dhoop me chalte hai to parchai saath kyu chalti hai
+23: wo options wale sawal jisme sahi option choose karte hai
+24: matlab is pattern me 24 ke aage kya number hoga || dono
+25: ekdum same
+26: matlab mere paas metre me hai wo cm me chahiye
+27: wo ending wala part jaha presentation khatam karte hai
+28: matlab naming words wale example jinhe underline kar saku
+29: bas ek extra din chahiye
+31: shop name ya brand name matlab dukaan ko kya naam du
+32: matlab jo Sunday ka discount hai usi discount ki post
+34: bolna kal bhejenge
+35: jo bhi kehte hai
+38: matlab feedback ya chota sa review lena hai khaane ka
+39: jo pending payment
+40: bas naam aur price chahiye
+41: roz roz kya daalu sochna padta hai
+44: matlab same 12 cup lene pe kaha se kam paise lagenge wo dekhna hai
+45: bas poster pe jo likhna hai wo do
+46: matlab Instagram pe naam ke neeche jo chota sa aata hai
+47: ek bhi red nahi bacha
+48: final wala total
+49: matlab dukaan ki jagah badli hai
+50: quote ya quotation matlab kitne ka dega box wo puchna hai
+51: chota thank you card
+52: matlab teeno din me barabar baantu to roz kitne orders hue
+53: wahi small medium large
+54: matlab abhi band hai par bas lunch break hai
+55: wo common sawal jo customer baar baar same sawal puchte hai
+56: matlab sabse pehle jo sunai dega
+57: matlab shelf pe milti julti cheez saath me aani chahiye
+60: baar baar wahi bol rahi hai
+61: jisme apne baare me batate hai
+62: CV me jaha likhte hai kaam pe kya kya kiya tha waha
+63: upar jo subject line hoti hai email ki wahi
+64: ek hi din
+65: to 11 baje interview me nahi aa paunga
+67: daily update ya status update bas aaj ka update
+68: wapas padhu to bohot rude lagta hai || chaar tak chahiye hi chahiye
+69: matlab kya baat karu aur kis baat pe kitni der baat karu
+70: matlab kis ko kya karna hai wo mere notes se nikaalo
+71: wo naam ke niche ek line jo profile kholne se pehle dikh jaati hai
+72: jaise sach me interviewer leta hai waise
+75: mail sahi tha par mail me jo file lagayi wo galat file thi
+77: jo apne aap jaata hai
+78: wo actual line jo certificate pe print hoti hai
+80: matlab aaj roz wale time pe nahi pahuch paunga
+84: wo wala note
+85: bas choti launch call hai
+87: tick karne wali list
+89: extension matlab deadline thodi aage karni hai
+90: matlab jo ek type ki skills hai wo
+## Gujarati 2
+1: ને ફરી વાંચું છું
+2: કહો કે પ્લાન કહો
+3: એટલે આખા ૮૦૦માંથી પંદર ટકાનો જે ભાગ થાય એ કેટલો થાય
+4: એકની જગ્યાએ બીજું બોલાઈ જાય છે || મારે એ ત્રણ જ યાદ કરવાના છે
+6: એ પાણી ઉપર જાય ને પાછું નીચે આવે એ ચક્રનો
+7: કયા ગ્રહ પછી કયો ગ્રહ આવે એ જ
+8: પહેલાં go લખું પછી પાછું go કાઢીને goes કરું છું.
+9: સવાલ જવાબવાળાં કાર્ડ જોઈએ છે એને
+10: એટલે શરૂઆતમાં જે બોલવાનું હોય એટલું જ
+12: પેલું તીરવાળું ચિત્ર જેમાં કોણ કોને ખાય એ બતાવીએ છીએ
+13: એ ત્રણ ગુણની જે સરેરાશ થાય એ
+14: પેલો x ની કિંમત શોધો એવો દાખલો છે ને એ જ
+15: એ શબ્દનો અર્થ શું થાય
+16: એટલે ઉપર મોટા અક્ષરે લખીએ એ શીર્ષક જ જોઈએ
+18: પહેલાં શું થયું ને પછી શું થયું એ રીતે
+19: એટલે વિરુદ્ધ અર્થવાળા શબ્દો જેને વિરુદ્ધાર્થી કહીએ એ
+20: ખાલી એ હેતુ કે ઉદ્દેશ જે પ્રયોગની ઉપર આવે એ જ
+21: આખા બાર
+22: એટલે તડકામાં ચાલીએ ત્યારે પડછાયો સાથે કેમ ચાલે
+23: પેલા વિકલ્પવાળા પ્રશ્નો જેમાં સાચો વિકલ્પ પસંદ કરવાનો હોય છે
+24: એટલે આ ક્રમમાં ૨૪ની આગળ કઈ સંખ્યા આવશે || બંને
+25: સાવ સરખા
+26: એટલે મારી પાસે લંબાઈ મીટરમાં છે એ સેમીમાં જોઈએ
+27: પેલો અંતનો ભાગ જ્યાં પ્રેઝન્ટેશન પૂરું કરીએ એ
+28: એટલે કે નામવાળા એવા દાખલા જેમાં નીચે લીટી કરી શકું
+29: ખાલી એક દિવસ વધારે જોઈએ છે
+31: દુકાનનું નામ કે બ્રાન્ડનું નામ એટલે લારીને શું નામ આપું
+32: એટલે રવિવારે જે છૂટ આપીએ છીએ એ જ છૂટ વિશેની પોસ્ટ
+35: જે કહો એ
+38: એટલે જમવા વિશે એમનો અભિપ્રાય કે પ્રતિભાવ લેવો છે
+39: જે પૈસા બાકી હતા એ
+40: એટલે ખાલી નામ ને ભાવ જોઈએ
+41: રોજ રોજ શું પોસ્ટ કરું એ વિચારવું પડે છે
+44: એટલે સરખા બાર કપ લેવા હોય તો ક્યાં ઓછા પૈસા થાય એ જોવું છે
+45: બસ પોસ્ટર પર શું લખું એ આપો
+46: એટલે ઇન્સ્ટાગ્રામમાં નામની નીચે પેલું નાનું આવે એમાં
+47: એક પણ લાલ નથી બચ્યો
+49: એટલે જગ્યા બદલી છે
+50: ક્વોટેશન કહો કે ભાવ કહો કેટલામાં આપશે એ પૂછવું છે
+51: થેંક યુ કાર્ડ જેવું
+52: એટલે ત્રણેય દિવસમાં સરખા વહેંચું તો રોજના કેટલા થાય
+53: એનાં એ જ નામ
+54: એટલે અત્યારે બંધ છે પણ ખાલી જમવાની રજા છે
+55: એફએક્યુ એટલે ગ્રાહકો ફરી ફરીને પૂછે એ જ સવાલ
+56: એટલે સૌ પહેલાં જે સંભળાય એ
+57: એટલે શેલ્ફ પર એક જાતની વસ્તુ એકસાથે આવે એમ
+60: વારંવાર એ જ કહે છે
+61: ને પેલું તમારા વિશે કહો ત્યારે પોતાનો પરિચય આપીએ એ
+62: સીવીમાં જ્યાં નોકરીમાં શું કામ કર્યું એ લખીએ છીએ ત્યાં
+63: ઉપર પેલી સબ્જેક્ટ લાઇન હોય છે એ જ
+64: એક જ દિવસ
+65: એટલે ૧૧ વાગ્યે ઇન્ટરવ્યૂમાં નહીં આવી શકું
+67: ડેઇલી અપડેટ કે સ્ટેટસ અપડેટ બસ આજનો અહેવાલ
+68: ચાર સુધીમાં તો જોઈએ જ
+69: એટલે શું વાત કરું ને કઈ વાત પર કેટલી વાર વાત કરું
+70: એટલે કોને શું કરવાનું છે એ મારી નોંધમાંથી કાઢો
+71: નામ નીચે એ એક લીટી જે પ્રોફાઇલ ખોલતાં પહેલાં દેખાય છે
+72: ખરેખર લેતા હોય એવી રીતે
+75: ઈમેલ સાચો હતો પણ ઈમેલ સાથે જોડેલી ફાઇલ ખોટી હતી
+78: એટલે પ્રમાણપત્રમાં જે વાક્ય છપાય એ
+80: એટલે આજે રોજના સમયે નહીં પહોંચી શકું
+84: એ નોંધ
+85: ખાલી નાનો ફોન છે
+87: ખરું કરવાની યાદી
+89: એટલે છેલ્લી તારીખ થોડી આગળ કરાવવી છે
+90: એટલે એક જાતની આવડત

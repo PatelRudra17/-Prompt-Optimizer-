@@ -1,0 +1,100 @@
+en|photosynthesis;;class 8|Hello, so basically I was thinking that you could help me. I want you to please explain how photosynthesis works for a class 8 student, with one simple example from daily life. Thank you in advance!
+en|150 words;;Mr. Shah|Can you please write a formal email to Mr. Shah asking for a meeting next week in order to discuss the project budget. Keep it polite, keep it polite. Under 150 words.
+en|Python;;don't use recursion|I would like you to explain how a binary search works in Python, but don't use recursion. I want to understand it for my exam at this point in time because I am weak in this topic.
+en|3 days;;Goa;;₹15,000|I want you to plan a trip of 3 days to Goa for two people with a budget of ₹15,000. Include food, travel and hotel. Thanks!
+en|SQL|So basically I have an interview tomorrow. Please give me a list of common SQL interview questions with short answers. Keep it simple. Keep it simple.
+en|React;;Vue|Could you please compare React and Vue for a beginner due to the fact that I am new to web development and I need to choose one in order to start my career.
+en|WhatsApp;;Diwali|Hey, can you write a WhatsApp message for my customers about our Diwali sale. It should be friendly and short!!!! Mention that the shop is open till late night.
+en|only vegetarian|I need you to suggest a weekly dinner plan for my family of four. Use only vegetarian recipes. A large number of my family members like spicy food, so keep that in mind.
+en|2 pages|Please summarize the main causes of the First World War in order to help me revise for my history exam. The answer should fit in 2 pages and have clear headings.
+en|LinkedIn|I was thinking that maybe my profile is boring. Please write a LinkedIn summary for a final year student who likes machine learning and has done two internships in small companies.
+en|not a doctor|I am not a doctor. Please explain what blood pressure numbers mean in simple words so that I can understand my father's report and ask better questions at the hospital.
+en|100 people|Hello! I would like you to prepare a checklist for a college event with 100 people. Include food, sound, seating and safety. Thank you so much in advance.
+en|gravity|What is gravity and why do objects fall at the same speed when there is no air? Please explain it with a simple experiment that I can do at home with my little brother.
+en|5 names;;bakery|Hi, please suggest 5 names for a bakery in a small city. In the event that a name is already famous, choose another one. The names should be easy to say in every language.
+en|resignation;;30 days|Kindly write a resignation letter for me due to the fact that I got a new job. My notice period is 30 days. Keep the tone positive and thank the team.
+en|laptop;;₹60,000|Can you suggest a laptop for video editing and college work with a budget of ₹60,000? With regard to battery, I need at least 6 hours. Weight is also important for me.
+en|noise|I live near a busy road and the noise is too much at night. What can I do to make my bedroom quieter without spending a lot of money or changing the windows?
+en|yoga;;knee pain|I want you to create a morning yoga routine for a beginner with knee pain. Avoid any pose that needs kneeling. Each and every step should be clear and easy to follow.
+en|CSS;;`flex`|So basically my page looks broken. Please explain how to center a box in CSS using `flex` and what each property does. I am a beginer so use simple words please.
+en|speech;;2 minutes|I want you to please write a farewell speech for my senior who helped me a lot. It should take about 2 minutes to read. Make it warm and a little funny.
+en|interest;;8.5%|Explain how loan interest is calculated for a home loan at 8.5% for 20 years. I would like to understand the diffrence between flat and reducing rates with an example.
+en|tomatoes|My tomatoes are getting yellow leaves and small brown spots. I water them every morning and they get sun until noon. What is wrong and how do I fix it this week?
+en|Instagram|Please write an Instagram caption for my cafe's new cold coffee. The cafe is near a college and most of the customers are students who come in the evening with friends.
+en|Git|I'd like you to explain the diffrence between Git merge and Git rebase. Please give me one example of each. I am confused about when to use which one in a team.
+en|never mention the price|Write a product description for a handmade leather wallet. It is slim, brown and has six card slots. Never mention the price. Keep it short, keep it short.
+en|solar system|Hey there, I need you to make a quiz about the solar system for my students in order to check what they learned. Ten questions with answers at the end. Thanks a lot!
+en|landlord|I want you to write a message to my landlord. The kitchen tap has been leaking for two weeks. In spite of the fact that I called twice, nobody came to fix it.
+en|marathon|I have been running for three months and I want to run a half marathon in December. Make a training plan with four running days per week and rest days between them.
+en|inflation|Could you explain how inflation affects a middle class family at this point in time? Please give me examples about food, rent and school fees so it is easy to understand.
+en|poem;;rain|Please write a poem about the first rain of the season and the smell of wet soil. It should feel happy and a little nostalgic. Four stanzas with simple rhymes are enough.
+hi|manager;;will not come tomorrow;;50 words|hello so basically i want ki tum mujhe please ek email likh do mere manager ko ki i will not come tomorrow becoz of fever, short rakhna, short hi rakhna, max 50 words
+hi|python;;list|bhai mujhe ye bata do ki python me list aur tuple me kya diffrence hai, simple example ke saath samjhao, example ke saath samjhao
+hi|bakery;;Sweet Crumbs|mujhe please ek accha sa instagram caption likh do meri bakery Sweet Crumbs ke liye, thoda funny ho aur youngsters ko pasand aaye
+hi|code use mat karo|kya aap mujhe bata sakte hai ki website kaise kaam karti hai, lekin code use mat karo, bas simple words me samjhao jaise kisi bacche ko samjhate hai
+hi|₹500|mai chahta hu ki tum mujhe ek weekly budget plan bana do, mere paas ₹500 har hafte hai, college canteen aur bus ka kharcha bhi dekhna hai
+hi|exam;;physics|mere exam agle hafte hai aur physics me bahut weak hu, mujhe ye bata do ki kaunse chapters pehle padhu aur roz kitne ghante padhna chahiye
+hi|sirf hindi me|ek choti si kahani likho jisme ek ladka aur uska kutta jungle me kho jate hai, sirf hindi me likhna, bacche ke liye honi chahiye, simple rakhna
+hi|interview|kal mera interview hai ek IT company me, mujhe yeh batao ki tell me about yourself ka answer kaise du, main fresher hu aur thoda nervous hu
+hi|paneer;;pyaz lahsun nahi|paneer ki sabzi ki recipe batao jo jaldi ban jaye, pyaz lahsun nahi dalna, 4 logo ke liye chahiye aur ingredients ghar me mil jaye
+hi|gym|bhai main 2 mahine se gym ja raha hu par weight kam nahi ho raha, diet me kya change karu, main vegetarian hu aur hostel me rehta hu
+hi|10 logo|hello bhai, office party ke liye 10 logo ka menu bata do, budget kam hai, budget kam hai, aur khana ghar pe hi banana hai
+hi|laptop|mera laptop bahut slow ho gaya hai aur kabhi kabhi hang bhi hota hai, mujhe ye bata do ki format kiye bina isko fast kaise karu
+hi|papa;;birthday|papa ke birthday ke liye ek pyara sa message likh do, wo bahut mehnat karte hai, emotional hona chahiye, zyada lamba nahi hona chahiye
+hi|resume|mera resume dekh ke batao kaise improve karu, main final year student hu, do project kiye hai aur ek internship, teh format bhi suggest karna
+hi|Ahmedabad|Ahmedabad me ek din me kaunsi jagah ghoom sakte hai, subah se shaam tak ka plan bana do, bus se jana hai aur khane ki jagah bhi batana
+hi|java;;loop|mujhe yeh bata do ki java me for loop aur while loop me kya antar hai, dono ka ek ek example do, exam me likhne layak answer chahiye
+hi|sharma ji|sharma ji ko ek message likh do ki meeting shaam ko shift ho gayi hai, respectful tone rakhna, respectful tone rakhna, aur sorry bhi bolna
+hi|15 minute|roz subah 15 minute me kya exercise kar sakta hu jo back pain me help kare, main din bhar computer pe kaam karta hu aur gym nahi jata
+hi|chai|chai ka thela lagana hai college ke paas, mujhe ye bata do ki shuru me kitna kharcha aayega aur kaunsi permission leni padti hai
+hi|neend|raat ko neend nahi aati aur subah uthne me problem hoti hai, phone bhi late tak use karta hu, koi aasan routine batao jo main follow kar saku
+hi|youtube|mera youtube channel cooking ka hai aur views nahi aa rahe, mujhe please title aur thumbnail ke ideas do jo chote channel ke liye kaam kare
+hi|dost|mera dost mujhse naraz hai kyunki main uski party me nahi gaya, usko manane ke liye ek message likh do jo natural lage, filmy na lage
+hi|excel;;VLOOKUP|excel me VLOOKUP kaise use karte hai, step by step samjhao, mere paas do sheet hai ek me naam aur dusre me marks, roll number common hai
+hi|loan|education loan lene se pehle kya kya check karna chahiye, mujhe ye bata do ki interest kab se lagta hai aur kaunse documents lagte hai
+hi|kids|bacho ke school ke liye tiffin ke 5 ideas do jo healthy bhi ho aur unko pasand bhi aaye, subah time kam hota hai isliye jaldi banna chahiye
+hi|machine learning|machine learning seekhna hai zero se, maths thoda weak hai, mujhe yeh batao ki pehle kya padhu aur kaunse chote project banau
+hi|plant|mere tulsi ke plant ke patte kaale ho rahe hai, roz paani deta hu aur dhoop bhi aati hai, kya problem ho sakti hai aur kya karu
+hi|train|train me lower berth chahiye dadi ke liye, mujhe ye bata do ki booking me kaunsa option select karu aur senior citizen ka kya rule hai
+hi|speech|teachers day ke liye ek choti speech likho, main class 10 me hu, 2 minute se zyada nahi honi chahiye, simple words use karna please
+hi|bike|bike ka mileage kam ho gaya hai pichle mahine se, service bhi karwayi thi, kya reason ho sakta hai aur main khud kya check kar sakta hu
+gu|ફોટોસિન્થેસિસ|મને ફોટોસિન્થેસિસ વિશે સરળ ભાષામાં સમજાવો, ધોરણ આઠના વિદ્યાર્થી માટે, એક ઉદાહરણ સાથે સમજાવો, એક ઉદાહરણ સાથે સમજાવો
+gu|કોડ વાપરશો નહીં|વેબસાઇટ કેવી રીતે કામ કરે છે તે સમજાવો, કોડ વાપરશો નહીં, સાદા શબ્દોમાં લખો
+gu|₹40;;₹50|આજથી ગુલાબજાંબુનો ભાવ ₹40 ને બદલે ₹50 કરવાનો છે, ગ્રાહકો માટે એક નાનો સંદેશ લખો
+gu|ફક્ત ગુજરાતીમાં|મારા મિત્રના લગ્ન માટે શુભેચ્છા સંદેશ લખો, ફક્ત ગુજરાતીમાં લખજો, બહુ લાંબો નહીં
+gu|અમદાવાદ|અમદાવાદમાં એક દિવસમાં કઈ કઈ જગ્યાએ ફરી શકાય? સવારથી સાંજ સુધીનો પ્લાન બનાવો
+gu|ડાયાબિટીસ|ડાયાબિટીસ વાળા વ્યક્તિએ રોજ શું ખાવું જોઈએ અને શું ન ખાવું જોઈએ? સરળ યાદી બનાવો
+gu|10 મિનિટ|સવારે 10 મિનિટમાં બને એવા નાસ્તાના પાંચ વિચાર આપો, બાળકોને ભાવે એવા હોવા જોઈએ
+gu|પરીક્ષા|મારી પરીક્ષા આવતા અઠવાડિયે છે અને ગણિત અઘરું લાગે છે, રોજનું સમયપત્રક બનાવી આપો
+gu|દુકાન|મારી મીઠાઈની દુકાન માટે દિવાળીની જાહેરાત લખો, ટૂંકી રાખો, ટૂંકી રાખો
+gu|વરસાદ|વરસાદ પર એક નાની કવિતા લખો જેમાં ખેતર, માટીની સુગંધ અને બાળકોની મજા હોય
+gu|mane;;dhokla|mane dhokla ni recipe aapo, 4 loko mate joiye che, ane oven vagar banavvani rit kahejo, badhu samajay evi rite lakhjo
+gu|code nathi joitu|website kevi rite kaam kare che e samjavo, code nathi joitu, sada shabdo ma lakhjo jethi mara papa ne pan samjay
+gu|dukan|mari kapda ni dukan mate whatsapp message lakhi aapo, navu stock aavyu che, 20% discount che, message tuko rakhjo, message tuko rakhjo
+gu|surat|surat ma ravivare farva mate sari jagya kaho, nana chokra sathe javanu che ane budget ochu che, khavani jagya pan kahejo
+gu|english|mane english bolta nathi aavdtu, roj 20 minute ma kevi rite practice karu e kaho, hu job kari ne sanje free thau chu
+gu|boss|mara boss ne email lakhvano che ke kale hu office nahi aavi saku, tabiyat sari nathi, email english ma lakhjo ane tuko rakhjo
+gu|kheti|kapas ni kheti ma pandada pila padi gaya che, pani barabar aapu chu, shu karan hoi shake ane shu karvu joiye
+gu|lagan|ben na lagan mate kharcha nu list banavi aapo, mehman 200 che, jamvanu, kapda, hall ane photo badhu aavi javu joiye
+gu|gruh udyog|mare ghare thi khakhra no dhandho sharu karvo che, ketlo kharcho thay ane kya licence joiye e vigatvar kaho
+gu|navratri|navratri mate instagram caption lakhi aapo, garba group no photo che, gujarati ane english banne mix karjo, funny rakhjo
+tr|don't use code|I want you to write 5 points about React for my class presentation but don't use code. The students are new, so please keep the language simple and friendly for them.
+tr|only 3 points;;₹1,500|Please give me a comparison of these two phone plans, only 3 points. The first costs ₹1,500 per year and the second costs ₹150 per month with more data every day.
+tr|can you eat this after surgery?|My uncle made a spicy pickle at home and gave us a big jar of it. My mother just came home from hospital. can you eat this after surgery? The doctor was busy today.
+tr|'please kindly wait'|Translate the notice 'please kindly wait' to Hindi and Gujarati for the reception desk of our clinic. Many old people visit us and they should understand it quickly and easily.
+tr|"in order to"|Please explain why the phrase "in order to" is often called wordy by editors, and show me two sentences where a shorter word works better in the same place.
+tr|15/08/2026;;10:30 am|Please write an invitation for the flag ceremony on 15/08/2026 at 10:30 am in the school ground. Parents are welcome. Everyone should come in white clothes and be on time.
+tr|except Sunday|I would like you to write an opening hours notice for my shop. We are open every day except Sunday from 9 am to 8 pm. Add a line about parking behind the shop.
+tr|https://example.com/a?b=1,2;;user@example.com|Please write a short notice for our team. The form is at https://example.com/a?b=1,2 and questions go to user@example.com. The last date is Friday, so ask them to hurry.
+tr|user_id;;app.py;;getUser()|I want you to explain why user_id is empty in app.py when I call getUser() after login. In order to debug, I printed the session and it had the right value.
+tr|unless it rains|Kindly write a message to the parents. The picnic is on Saturday unless it rains. Children should bring water, a cap and a small snack, and reach school by eight in the morning.
+tr|can you make money from blogging in India?|My cousin says that blogs are dead and that nobody reads them now. can you make money from blogging in India? I like to write about food and local places in my free time.
+tr|please kindly send the money back|Rewrite this: please kindly send the money back in order to close the case. I want you to be nice, thank you in advance for the help with the return.
+tr|not more than 200 words|Please write an essay on clean water for a school contest, not more than 200 words. In order to win, it needs a strong first line and a clear message at the end.
+tr|3.5 kg;;-5°C|Explain how long I should thaw a frozen turkey of 3.5 kg that was stored at -5°C. I want to cook it on Sunday afternoon and I have a small fridge and a big sink.
+tr|don't call him|I want you to write a message to my brother about the family dinner. My father is still angry, so don't call him, send the text to my brother only. Keep the tone calm.
+tr|recieve|What is the correct spelling of recieve and why do so many people get it wrong? Please give me an easy rule and a few other words that follow the same rule in English.
+tr|without sugar;;exactly 2 cups|Please give me a cake recipe without sugar. I have exactly 2 cups of flour, some dates, milk and butter. I would like it to be soft so that my grandmother can eat it.
+tr|print("so basically")|Please explain what this does and why the output has two lines, I am new to programming and my teacher asked about it: print("so basically") and then print("in order to")
+tr|don't say sorry;;never late|Please write a reply to a customer who says the order was late. It was never late, so don't say sorry. Be polite and offer to share the delivery photo with him today.
+tr|neither tea nor coffee|I want you to suggest a warm evening drink for my mother. She drinks neither tea nor coffee. It should be easy to make at home and should help her sleep well at night.

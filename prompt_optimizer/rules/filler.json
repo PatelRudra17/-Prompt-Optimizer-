@@ -1,0 +1,6 @@
+{
+  "greetings": ["hello", "hi", "hey", "hii", "namaste", "good morning", "good evening"],
+  "openers": ["so basically i was thinking that maybe", "so basically i was thinking that", "i was thinking that maybe", "i was just wondering if", "so basically", "basically", "so actually", "okay so", "ok so", "well,"],
+  "request_openers": ["i want you to", "i would like you to", "i'd like you to", "i need you to", "i was hoping you could", "i need your help to", "i am looking for you to", "i'm looking for you to"],
+  "closers": ["thank you so much in advance", "thank you in advance", "thanks in advance", "thank you so much", "thank you very much", "thank you", "thanks a lot", "thanks", "thx", "dhanyavaad", "dhanyavad", "shukriya", "aabhar"]
+}

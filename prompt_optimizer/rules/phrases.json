@@ -1,0 +1,38 @@
+{
+  "english": {
+    "in order to": "to",
+    "due to the fact that": "because",
+    "in spite of the fact that": "although",
+    "at this point in time": "now",
+    "in the event that": "if",
+    "a large number of": "many",
+    "with regard to": "about",
+    "each and every": "every",
+    "for the purpose of": "for",
+    "prior to": "before",
+    "on a daily basis": "daily",
+    "is able to": "can",
+    "are able to": "can"
+  },
+  "hinglish": {
+    "mujhe ye bata do ki": "batao",
+    "mujhe yeh bata do ki": "batao",
+    "mujhe ye batao ki": "batao",
+    "mujhe yeh batao ki": "batao",
+    "kya aap mujhe bata sakte hai ki": "batao",
+    "kya aap mujhe bata sakte ho ki": "batao",
+    "kya aap mujhe bata sakte hain ki": "batao",
+    "kya tum mujhe bata sakte ho ki": "batao",
+    "i want ki tum mujhe please": "",
+    "i want ki tum mujhe": "",
+    "mai chahta hu ki tum mujhe": "",
+    "main chahta hu ki aap mujhe": "",
+    "mujhe please": "mujhe"
+  },
+  "hindi_gujarati": {
+    "कृपया मुझे बताइए कि": "बताइए",
+    "क्या आप मुझे बता सकते हैं कि": "बताइए",
+    "મને જણાવો કે": "જણાવો",
+    "કૃપા કરીને મને જણાવો કે": "જણાવો"
+  }
+}

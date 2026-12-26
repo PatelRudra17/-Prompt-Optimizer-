@@ -1,0 +1,8 @@
+{
+  "clause": ["not", "never", "no", "none", "nor", "neither", "only", "just", "avoid", "exclude", "skip", "cannot", "dont", "cant", "wont", "doesnt", "didnt", "isnt", "shouldnt",
+             "nahi", "nahin", "nhi", "nai", "mat", "mt", "na", "bina", "sirf", "keval", "ke alawa",
+             "nathi", "vagar", "sivay", "fakt", "matra",
+             "नहीं", "नही", "मत", "ना", "बिना", "सिर्फ", "केवल", "अलावा",
+             "નહીં", "નહિ", "નહી", "નથી", "ના", "ન", "વગર", "સિવાય", "ફક્ત", "માત્ર"],
+  "forward": ["without", "except", "unless", "excluding", "apart from", "instead of", "rather than", "at least", "at most", "exactly", "less than", "more than", "no more than", "up to", "kam se kam", "zyada se zyada"]
+}

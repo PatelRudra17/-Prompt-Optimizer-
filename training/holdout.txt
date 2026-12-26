@@ -1,0 +1,22 @@
+# New prompts that were never used for training or for choosing limits. [[ ]] marks a part that may be deleted.
+I need an invoice, [[a bill, basically the paper that shows what they owe]]. It is for 3 chairs at ₹900 each.
+Suggest a name for my dog, [[like what should I call my dog]]. He is brown, lazy and loves cheese.
+I want to stop my tap from dripping, [[I mean the tap that keeps dripping]]. I have only a spanner at home.
+Write a birthday wish for my aunt, [[a message to wish her on her birthday]]. She turned sixty and loves gardening.
+How do I remove a coffee stain, [[like get the coffee mark out]]? It is on a white cotton shirt.
+I need a rental agreement, like an agreement for a shared flat with two tenants. Mention the deposit.
+Draw a chart, a pie chart that shows rent, food and travel. Rent is half of the total.
+I want a playlist, basically slow songs for a rainy evening without any sad lyrics. Give me fifteen songs.
+Teach me chess, I mean how the knight and bishop move. I already know the other pieces.
+Write a function, a recursive function that returns the factorial. Add a check for negative input.
+Mujhe chutney ki recipe chahiye [[matlab chutney kaise banate hai]]. Pudina aur imli dono ghar pe hai.
+Bachche ka naam sochna hai [[matlab bachche ko kya naam de]]. Naam A se shuru hona chahiye.
+Kursi tut gayi hai [[matlab kursi ab tuti hui hai]]. Lakdi ki hai use ghar pe kaise jodu.
+Mujhe ek game banana hai matlab saanp wala game jo keyboard se chale. Score upar dikhna chahiye.
+Letter likhna hai matlab society ke secretary ko paani ki shikayat ka letter. Tone izzat wala ho.
+Cycle leni hai matlab gear wali cycle jo pahaad pe chale. Budget pandrah hazaar hai.
+ચટણીની રીત જોઈએ [[એટલે ચટણી કેવી રીતે બનાવાય]]. ફુદીનો અને આમલી ઘરમાં છે.
+ખુરશી તૂટી ગઈ છે [[એટલે ખુરશી હવે તૂટેલી છે]]. લાકડાની છે ઘરે કેવી રીતે જોડું.
+મારે રમત બનાવવી છે એટલે સાપવાળી રમત જે કીબોર્ડથી ચાલે. સ્કોર ઉપર દેખાવો જોઈએ.
+પત્ર લખવો છે એટલે સોસાયટીના મંત્રીને પાણીની ફરિયાદનો પત્ર. ભાષા માનભરી રાખજો.
+સાઇકલ લેવી છે એટલે ગિયરવાળી સાઇકલ જે પહાડ પર ચાલે. બજેટ પંદર હજાર છે.

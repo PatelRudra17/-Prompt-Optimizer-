@@ -1,0 +1,12 @@
+{
+  "numbers": ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "twelve", "first", "second", "third", "last", "next", "half", "double",
+              "teen", "char", "chaar", "paanch", "panch", "chhe", "saat", "aath", "nau", "das", "baarah", "pehla", "pehle", "pehli", "aakhri", "aadha",
+              "બે", "ત્રણ", "ચાર", "પાંચ", "છ", "સાત", "આઠ", "નવ", "દસ", "બાર", "પહેલું", "પહેલી", "પહેલા", "છેલ્લું", "છેલ્લી"],
+  "looks": ["red", "blue", "green", "white", "yellow", "brown", "pink", "round", "big", "small", "large", "tiny", "dark", "bold", "funny", "sad", "formal", "polite",
+            "lal", "laal", "neela", "hara", "safed", "peela", "gol", "bada", "badi", "chhota", "lamba", "darawni",
+            "લાલ", "વાદળી", "લીલો", "સફેદ", "પીળો", "ગોળ", "મોટું", "મોટાં", "નાનું", "ડરામણી"],
+  "time": ["today", "tomorrow", "daily", "weekly", "monthly", "yearly", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "weekend", "morning", "night", "permanently", "offline",
+           "aaj", "kal", "roz", "subah", "raat", "hafte", "mahine", "આજે", "કાલે", "રોજ", "સવારે", "રાતે", "સોમવારે", "મંગળવારે", "બુધવારે", "ગુરુવારે", "શુક્રવારે", "શનિવારે", "રવિવારે"],
+  "adds_detail": ["with", "who", "whose", "jisme", "jisse", "jinhe", "જેમાં", "જેની", "જેને"],
+  "questions": ["what", "why", "how", "when", "where", "which", "who", "kya", "kyu", "kyun", "kaise", "kab", "kaha", "kaun", "kaunsa", "kitna", "kitne", "kitni", "શું", "કેમ", "ક્યારે", "ક્યાં", "કેટલા", "કેટલો", "કેટલું", "કયો", "કઈ"]
+}
